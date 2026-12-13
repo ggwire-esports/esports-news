@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:15:37.602Z",
+  "updatedAt": "2026-12-13T04:02:29.660Z",
   "articles": [
     {
       "title": "Riot Games Unveils Trailer for VALORANT Animated Short Film",
@@ -92,6 +92,33 @@
       "game": "valorant"
     },
     {
+      "title": "Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU",
+      "description": "A developer has recreated Counter-Strike 2 from scratch, achieving 945,000 FPS across parallel simulations on a single NVIDIA RTX PRO 6000 GPU.",
+      "url": "https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/",
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg",
+      "publishedAt": "2026-12-12T11:49:42Z",
+      "source": "Wccftech",
+      "game": "cs2"
+    },
+    {
+      "title": "From Counter-Strike to chess supremacy",
+      "description": "At 12, Javokhir Sindarov had already achieved what most chess players spend a lifetime chasing. Eight years later, the Uzbek has reached an even greater height, becoming his country’s first undisputed World Chess Champion and the second-youngest in history, behind only the man he beat -- India's Gukesh Dommaraju -- in Geneva on Thursday.",
+      "url": "https://www.thedailystar.net/sports/more-sports/chess/news/counter-strike-chess-supremacy-4358726",
+      "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Javokhir%20Sindarov.jpg",
+      "publishedAt": "2026-12-12T03:30:46Z",
+      "source": "The Daily Star",
+      "game": "cs2"
+    },
+    {
+      "title": "BLAST Open Rio 2027 moved to Malta",
+      "description": "BLAST announced on Thursday 10 December 2026 that BLAST Open Rio de Janeiro 2027 will not be played in Brazil. The 16-team CS2 event moves to BLAST’s studio",
+      "url": "https://www.europesays.com/3436948/",
+      "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797028928.jpeg",
+      "publishedAt": "2026-12-11T22:42:06Z",
+      "source": "EUROPE SAYS",
+      "game": "cs2"
+    },
+    {
       "title": "Shunning engines, working on puzzles and staying off Counter-Strike: How Sindarov became chess' newest king",
       "description": "Till the end of 2024, Javokhir, while already being a very strong GM, wasn't as hardworking as some of the other players at the elite level. As soon as 2025 daw",
       "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/11/shunning-engines-working-on-puzzles-and-staying-off-counter-strike-how-sindarov-became-chess-newest-king",
@@ -155,33 +182,6 @@
       "game": "cs2"
     },
     {
-      "title": "CS2 item market cap falls by almost half in a year",
-      "description": "The market capitalization of CS2 in-game skins and items has dropped by roughly $4B since its October 2025 peak.",
-      "url": "https://protos.com/cs2-item-market-cap-falls-by-almost-half-in-a-year/",
-      "image": "https://protos-media.s3.eu-west-2.amazonaws.com/wp-content/uploads/2026/11/27165144/Protos-Artwork-CS2Halved-SIMG.jpg",
-      "publishedAt": "2026-11-27T19:46:35Z",
-      "source": "Protos",
-      "game": "cs2"
-    },
-    {
-      "title": "Best friends, secret seconds & Counter-Strike: Gukesh and Sindarov's entourages",
-      "description": "Both contestants at the World Chess Championship have around them people to keep them in a good frame of mind, but while the Indian has kept the identity of his seconds secret, Sindarov named them at the press conference itself",
-      "url": "https://indianexpress.com/article/sports/chess/gukesh-javokhir-sindarov-entourage-world-championships-10976772/",
-      "image": "https://images.indianexpress.com/2026/11/Sindarov-Gukesh.jpg",
-      "publishedAt": "2026-11-24T13:12:14Z",
-      "source": "The Indian Express",
-      "game": "cs2"
-    },
-    {
-      "title": "iShowSpeed, Counter-Strike 2 and Team Vitality among winners at 2026 Esports Awards",
-      "description": "The 2026 Esports Awards has named iShowSpeed Streamer of the Year, Counter-Strike 2 Esports Game of the Year and Team Vitality Esports Organisation of the Year at a ceremony held on November 17th in M",
-      "url": "https://www.invenglobal.com/articles/28783/ishowspeed-counter-strike-2-and-team-vitality-among-winners-at-2026-esports-awards",
-      "image": "https://static.invenglobal.com/upload/image/2026/11/18/i1795013965162288.jpeg",
-      "publishedAt": "2026-11-18T14:59:28Z",
-      "source": "InvenGlobal",
-      "game": "cs2"
-    },
-    {
       "title": "LoL Champion Eunpyeong Meditech High School: \"Hope More Students Participate\"",
       "description": "On the 6th, Eunpyeong Meditech High School defeated Ahyeon Information Industry High School to win the League of Legends tournament finals at the 2026 National Middle & High School Esports Championship held at Busan Esports Arena.",
       "url": "https://www.invenglobal.com/articles/29627/lol-champion-eunpyeong-meditech-high-school-hope-more-students-participate",
@@ -227,6 +227,69 @@
       "game": "lol"
     },
     {
+      "title": "Fortnite Officially Reveals Winterfest 2026 with 2",
+      "description": "Fortnite's yearly festive event is nearly here, and it's shaping up to be the biggest on yet.",
+      "url": "https://www.polygon.com/fortnite-winterfest-2026-reveal-trailer/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-winterfest-art-2026.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-12T15:41:52Z",
+      "source": "Polygon",
+      "game": "fortnite"
+    },
+    {
+      "title": "Fortnite Officially Reveals Big Plans for the Future",
+      "description": "Epic Games is working on a \"wonky\" overhaul for Fortnite, changing its style and UI to return it to its roots.",
+      "url": "https://www.polygon.com/fortnite-future-plans-wonk-style-ui-overhaul-2027/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/one-piece-luffy-and-zoro.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-12T15:37:40Z",
+      "source": "Polygon",
+      "game": "fortnite"
+    },
+    {
+      "title": "Fortnite Winterfest 2026 Release Date and New Skins Revealed",
+      "description": "When does Winterfest start in Fortnite 2026? Find out the release date, update time for all regions, new skins, and free Christmas presents.",
+      "url": "https://www.vice.com/en/article/fortnite-winterfest-2026-release-date-new-skins/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Fortnite-Winterfest-2026-Release-Date-and-New-Skins-Revealed.jpg?w=1280",
+      "publishedAt": "2026-12-12T15:06:03Z",
+      "source": "VICE",
+      "game": "fortnite"
+    },
+    {
+      "title": "Time to get back into Fortnite",
+      "description": "Plus: Timberlake on Apple TV, the GTA VI score, Ink, the Mophie Juice Pack Extreme, and more in this week’s Installer newsletter.",
+      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-155.jpg?quality=90&strip=all&crop=0%2C3.4314055370866%2C100%2C93.137188925827&w=1200",
+      "publishedAt": "2026-12-12T13:00:00Z",
+      "source": "The Verge",
+      "game": "fortnite"
+    },
+    {
+      "title": "Is There an Infinite Token in Fortnite? Free Item Shop Access Explained",
+      "description": "Is there an Infinite Token in Fortnite? Here's the truth behind the free Item Shop access rumors and what you can actually earn during Power Hour.",
+      "url": "https://www.vice.com/en/article/fortnite-infinite-token-free-item-shop-access/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Is-There-an-Infinite-Token-in-Fortnite-Power-Hour-Rewards-Explained.jpg?w=1280",
+      "publishedAt": "2026-12-12T12:38:35Z",
+      "source": "VICE",
+      "game": "fortnite"
+    },
+    {
+      "title": "Fortnite Infinite Hours Start Time Today - All Sprites and Rewards",
+      "description": "Find out when Fortnite Infinite Hours starts today, which Sprites are returning, how to earn double rewards and whether there is an Infinite Token.",
+      "url": "https://www.vice.com/en/article/fortnite-infinite-hours-start-time-sprites-rewards/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Fortnite-Infinite-Hours-Start-Time-Today-All-Sprites-and-Rewards.jpg?w=1280",
+      "publishedAt": "2026-12-12T11:57:37Z",
+      "source": "VICE",
+      "game": "fortnite"
+    },
+    {
+      "title": "Fortnite Infinite Hours (December 12, 2026): Timings for all regions",
+      "description": "Fortnite's new boosted-event format has arrived, and the first Infinite Hours of Infinite Season 1 go live today, Saturday, December 12, 2026.",
+      "url": "https://timesofindia.indiatimes.com/sports/esports/fortnite/fortnite-infinite-hours-december-12-2026-timings-for-all-regions/articleshow/136676704.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136676761,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-12T09:03:00Z",
+      "source": "Times of India",
+      "game": "fortnite"
+    },
+    {
       "title": "Drake's \"Take Care\" Back On Top Of The Charts Following \"Fortnite\" Event",
       "description": "Drake remains one of the biggest artists in the entire world, and his classic albums continue to reach new audiences.",
       "url": "https://www.hotnewhiphop.com/1018184-drake-take-care-fortnite-event-charts",
@@ -251,69 +314,6 @@
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-10-at-9-04-30-pm.jpg?w=1600&h=900&fit=crop",
       "publishedAt": "2026-12-11T02:10:42Z",
       "source": "Polygon",
-      "game": "fortnite"
-    },
-    {
-      "title": "Final Fantasy 7 Fortnite Collab Announced at The Game Awards",
-      "description": "The Final Fantasy 7 Fortnite collab arrives in January 2027. Here’s what the Game Awards teaser hints at for Sephiroth, Cloud, and the Buster Sword.",
-      "url": "https://www.vice.com/en/article/final-fantasy-7-fortnite-collab/",
-      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/final-fantasy-7-fortnite-collab.jpg?w=1280",
-      "publishedAt": "2026-12-11T02:10:03Z",
-      "source": "VICE",
-      "game": "fortnite"
-    },
-    {
-      "title": "Fortnite Releases 2 Post Malone Collaboration Outfits",
-      "description": "Epic Games announced on December 11 that it has introduced Post Malone collaboration content to Fortnite. Marking Post Malone's arrival in the Icon Series, two outfits, three emotes, and three Jam Tracks based on his hit songs have been added.",
-      "url": "https://www.invenglobal.com/articles/29834/fortnite-releases-2-post-malone-collaboration-outfits",
-      "image": "https://static.invenglobal.com/upload/image/2026/12/11/i1796948954439948.jpeg",
-      "publishedAt": "2026-12-11T00:27:17Z",
-      "source": "InvenGlobal",
-      "game": "fortnite"
-    },
-    {
-      "title": "Fortnite x Kung Fu Panda collaboration: Release date, skins, price, and more",
-      "description": "The Dragon Warrior is heading to Fortnite Infinite Season 1.",
-      "url": "https://timesofindia.indiatimes.com/sports/esports/fortnite/fortnite-x-kung-fu-panda-collaboration-release-date-skins-price-and-more/articleshow/136632571.cms",
-      "image": "https://static.toiimg.com/thumb/msid-136632623,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "publishedAt": "2026-12-10T17:17:00Z",
-      "source": "Times of India",
-      "game": "fortnite"
-    },
-    {
-      "title": "Indie studio says Epic asked to use AI in Fortnite crossover - a collab the devs admit is \"keeping our studio open,\" even if that means \"selling out\"",
-      "description": "\"No AI was used in the development of our assets\" as Kaizen Game Works \"said no\" to the tech",
-      "url": "https://www.gamesradar.com/games/fortnite/indie-studio-says-epic-asked-to-use-ai-in-fortnite-crossover-a-collab-the-devs-admit-is-keeping-our-studio-open-even-if-that-means-selling-out/",
-      "image": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY-1920-80.jpg",
-      "publishedAt": "2026-12-10T16:19:25Z",
-      "source": "GamesRadar+",
-      "game": "fortnite"
-    },
-    {
-      "title": "Epic Games is going all in on AI, whether ‘Fortnite' players like it or not",
-      "description": "The company’s embrace of generative AI has sparked outrage among fans, who are directing their frustration at Epic Games founder and CEO Tim Sweeney.",
-      "url": "https://www.nbcchicago.com/entertainment/entertainment-news/epic-games-ai-fortnite-players/4027527/",
-      "image": "https://media.nbcchicago.com/2026/12/261208-fortnite-sweeney-sjr-1600-adc72d.jpg?quality=85&strip=all&resize=1200%2C675",
-      "publishedAt": "2026-12-10T01:02:57Z",
-      "source": "NBC 5 Chicago",
-      "game": "fortnite"
-    },
-    {
-      "title": "Epic Games is going all in on AI, whether ‘Fortnite' players like it or not",
-      "description": "The company’s embrace of generative AI has sparked outrage among fans, who are directing their frustration at Epic Games founder and CEO Tim Sweeney.",
-      "url": "https://www.nbcboston.com/entertainment/entertainment-news/epic-games-ai-fortnite-players/4062285/",
-      "image": "https://media.nbcboston.com/2026/12/261208-fortnite-sweeney-sjr-1600-adc72d.jpg?quality=85&strip=all&resize=1200%2C675",
-      "publishedAt": "2026-12-10T01:02:57Z",
-      "source": "NBC10 Boston",
-      "game": "fortnite"
-    },
-    {
-      "title": "Epic Games is going all in on AI, whether ‘Fortnite’ players like it or not",
-      "description": "“Fortnite” has become the latest flashpoint in gamers’ fight over generative AI, with Epic Games executives doubling down on the technology even as players revolt against its use in game development.",
-      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/fortnite-epic-games-ai-backlash-ceo-tim-sweeney-rcna611377",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261208-fortnite-sweeney-sjr-1600-adc72d.jpg",
-      "publishedAt": "2026-12-09T22:38:39Z",
-      "source": "NBC News",
       "game": "fortnite"
     },
     {
