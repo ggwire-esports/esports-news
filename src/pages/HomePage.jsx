@@ -23,6 +23,12 @@ export default function HomePage() {
   );
   const gameById = useMemo(() => new Map(games.map((game) => [game.id, game])), [games]);
   const selectedName = selectedGame === 'all' ? 'Latest stories' : `${gameById.get(selectedGame)?.name || 'Game'} news`;
+  const hasActiveFilters = selectedGame !== 'all' || searchTerm.trim().length > 0;
+
+  const handleResetFilters = () => {
+    setSelectedGame('all');
+    setSearchTerm('');
+  };
 
   if (loading) return <main className="container page-section"><LoadingState /></main>;
 
@@ -75,7 +81,14 @@ export default function HomePage() {
           <section className="news-column" aria-labelledby="news-list-heading">
             <div className="subsection-heading">
               <h3 id="news-list-heading">{selectedName}</h3>
-              <span>{filteredNews.length} {filteredNews.length === 1 ? 'story' : 'stories'}</span>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                {hasActiveFilters && (
+                  <button type="button" className="text-link" onClick={handleResetFilters}>
+                    Reset filters
+                  </button>
+                )}
+                <span>{filteredNews.length} {filteredNews.length === 1 ? 'story' : 'stories'}</span>
+              </div>
             </div>
             {filteredNews.length === 0 ? (
               <EmptyState title="No stories found" description="Try another game filter or a different search phrase." />
