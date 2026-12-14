@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:02:52.048Z",
+  "updatedAt": "2026-12-14T13:02:31.943Z",
   "matches": [
     {
       "game": "cs2",
@@ -18,230 +18,6 @@
       "stream": "https://kick.com/fiesta_cs"
     },
     {
-      "game": "cs2",
-      "time": "2026-12-13T21:00:00Z",
-      "league": "ESEA",
-      "teams": [
-        {
-          "name": "ZOTIX",
-          "image": "https://cdn-api.pandascore.co/images/team/image/133991/600px_zotix_lightmode.png"
-        },
-        {
-          "name": "OLDBOYS PL",
-          "image": "https://cdn-api.pandascore.co/images/team/image/137474/600px_oldboys_lightmode.png"
-        }
-      ],
-      "stream": "https://kick.com/analyticvictor"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-13T21:45:00Z",
-      "league": "CCT Europe",
-      "teams": [
-        {
-          "name": "TPE",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138897/712px_traffic_pills_esports_lightmode.png"
-        },
-        {
-          "name": "POOHANK",
-          "image": ""
-        }
-      ],
-      "stream": "https://kick.com/cct_cs7"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-13T21:45:00Z",
-      "league": "CCT Europe",
-      "teams": [
-        {
-          "name": "BoysBand",
-          "image": ""
-        },
-        {
-          "name": "Y27",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
-        }
-      ],
-      "stream": "https://kick.com/cct_cs3"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-14T00:00:00Z",
-      "league": "Punto Gamers Cup",
-      "teams": [
-        {
-          "name": "9z",
-          "image": "https://cdn-api.pandascore.co/images/team/image/126709/9z_team_2024_lightmode.png"
-        },
-        {
-          "name": "PPG",
-          "image": ""
-        }
-      ],
-      "stream": "https://www.twitch.tv/puntogamers_"
-    },
-    {
-      "game": "valorant",
-      "time": "2026-12-14T01:00:00Z",
-      "league": "Red Bull Home Ground",
-      "teams": [
-        {
-          "name": "FNC",
-          "image": "https://cdn-api.pandascore.co/images/team/image/128537/900px_fnatic_2020.png"
-        },
-        {
-          "name": "G2",
-          "image": "https://cdn-api.pandascore.co/images/team/image/128538/900px_g2_esports_2019.png"
-        }
-      ],
-      "stream": "https://www.youtube.com/redbulllfg/live"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-14T01:00:00Z",
-      "league": "CROSSFIRE",
-      "teams": [
-        {
-          "name": "REGAIN",
-          "image": "https://cdn-api.pandascore.co/images/team/image/133997/164px_regain_cs2_team_lightmode.png"
-        },
-        {
-          "name": "MARS",
-          "image": "https://cdn-api.pandascore.co/images/team/image/136318/123px_marsborne_logo_allmode.png"
-        }
-      ],
-      "stream": ""
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-14T08:00:00Z",
-      "league": "CIS Battle",
-      "teams": [
-        {
-          "name": "TS",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png"
-        },
-        {
-          "name": "4P",
-          "image": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/cisdota2"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-14T09:00:00Z",
-      "league": "United21",
-      "teams": [
-        {
-          "name": "TCF",
-          "image": "https://cdn-api.pandascore.co/images/team/image/131552/571px_the_chosen_few_lightmode.png"
-        },
-        {
-          "name": "THE GRIT",
-          "image": ""
-        }
-      ],
-      "stream": "https://kick.com/united21_en"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-14T09:00:00Z",
-      "league": "European Pro League",
-      "teams": [
-        {
-          "name": "SPE",
-          "image": ""
-        },
-        {
-          "name": "LT",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png"
-        }
-      ],
-      "stream": "https://kick.com/eplcs_en"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-14T10:00:00Z",
-      "league": "EPL Masters",
-      "teams": [
-        {
-          "name": "IAC",
-          "image": "https://cdn-api.pandascore.co/images/team/image/129891/161px_inter_active_philippines_202309_allmode.png"
-        },
-        {
-          "name": "Red John",
-          "image": ""
-        }
-      ],
-      "stream": "https://kick.com/epldota_en2"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-14T11:00:00Z",
-      "league": "CIS Battle",
-      "teams": [
-        {
-          "name": "LVLUP",
-          "image": "https://cdn-api.pandascore.co/images/team/image/1948/t11113.png"
-        },
-        {
-          "name": "4P",
-          "image": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/cisdota2"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-14T11:30:00Z",
-      "league": "United21",
-      "teams": [
-        {
-          "name": "EAC",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png"
-        },
-        {
-          "name": "NXT",
-          "image": ""
-        }
-      ],
-      "stream": "https://kick.com/united21_en"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-14T11:30:00Z",
-      "league": "European Pro League",
-      "teams": [
-        {
-          "name": "NAVI.J",
-          "image": "https://cdn-api.pandascore.co/images/team/image/126491/630px_na_vi_jr.png"
-        },
-        {
-          "name": "PRE",
-          "image": "https://cdn-api.pandascore.co/images/team/image/136846/get_team_logos.png"
-        }
-      ],
-      "stream": "https://kick.com/eplcs_en"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-14T12:00:00Z",
-      "league": "Esports Pro Circuit ",
-      "teams": [
-        {
-          "name": "4iki",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138761/706px_4ikibamboni_allmode.png"
-        },
-        {
-          "name": "old blood",
-          "image": ""
-        }
-      ],
-      "stream": "https://www.twitch.tv/epc_ru"
-    },
-    {
       "game": "dota2",
       "time": "2026-12-14T13:00:00Z",
       "league": "EPL Masters",
@@ -255,7 +31,151 @@
           "image": ""
         }
       ],
-      "stream": "https://kick.com/epldota_en2"
+      "stream": "https://www.twitch.tv/ya4iller"
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-14T14:00:00Z",
+      "league": "ESL Challenger League",
+      "teams": [
+        {
+          "name": "MGC",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png"
+        },
+        {
+          "name": "Y.TigeRES",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137581/734px_young_tige_res_allmode.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/breezbros"
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-14T14:00:00Z",
+      "league": "ESL Challenger League",
+      "teams": [
+        {
+          "name": "WBT.A",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138976/628px_white_bit_academy_allmode.png"
+        },
+        {
+          "name": "SPE",
+          "image": ""
+        }
+      ],
+      "stream": "https://kick.com/mominpk"
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-14T14:00:00Z",
+      "league": "ESL Challenger League",
+      "teams": [
+        {
+          "name": "IC.A",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138101/192px_inner_circle_esports_lightmode.png"
+        },
+        {
+          "name": "Noir Verse",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138812/658px_noir_verse_allmode.png"
+        }
+      ],
+      "stream": ""
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-14T14:00:00Z",
+      "league": "ESL Challenger League",
+      "teams": [
+        {
+          "name": "NEM",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137289/190px_team_nem_darkmode.png"
+        },
+        {
+          "name": "SKR",
+          "image": ""
+        }
+      ],
+      "stream": "https://kick.com/luddiie"
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-14T14:00:00Z",
+      "league": "ESL Challenger League",
+      "teams": [
+        {
+          "name": "MZP",
+          "image": "https://cdn-api.pandascore.co/images/team/image/129440/900px_metizport_2025_allmode.png"
+        },
+        {
+          "name": "FF",
+          "image": "https://cdn-api.pandascore.co/images/team/image/135474/190px_fire_flux_esports_allmode.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/watchfulTVc"
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-14T14:00:00Z",
+      "league": "ESL Challenger League",
+      "teams": [
+        {
+          "name": "BMB",
+          "image": "https://cdn-api.pandascore.co/images/team/image/136516/285px_basement_boys_lightmode.png"
+        },
+        {
+          "name": "MOUZ.N",
+          "image": "https://cdn-api.pandascore.co/images/team/image/129160/mou_zlogo_square.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/watchfulTVb"
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-14T14:00:00Z",
+      "league": "ESL Challenger League",
+      "teams": [
+        {
+          "name": "PCIFIC",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138660/wraith_pcific_allmode.png"
+        },
+        {
+          "name": "XMETA",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139443/600px_xmeta_lightmode.png"
+        }
+      ],
+      "stream": "https://kick.com/rowincy"
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-14T14:00:00Z",
+      "league": "ESL Challenger League",
+      "teams": [
+        {
+          "name": "FNC",
+          "image": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png"
+        },
+        {
+          "name": "VLQ",
+          "image": ""
+        }
+      ],
+      "stream": "https://www.twitch.tv/eslcs"
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-14T14:00:00Z",
+      "league": "United21",
+      "teams": [
+        {
+          "name": "Prestige Academy",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138678/get_team_logos.png"
+        },
+        {
+          "name": "Invicta",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137951/420px_invicta_cs2_allmode.png"
+        }
+      ],
+      "stream": "https://kick.com/united21_en"
     },
     {
       "game": "dota2",
@@ -281,6 +201,10 @@
         {
           "name": "Red John",
           "image": ""
+        },
+        {
+          "name": "TS",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png"
         }
       ],
       "stream": "https://www.twitch.tv/epc_ru"
@@ -328,6 +252,70 @@
         }
       ],
       "stream": "https://www.twitch.tv/epc_ru"
+    },
+    {
+      "game": "dota2",
+      "time": "2026-12-14T19:00:00Z",
+      "league": "EPL Masters",
+      "teams": [
+        {
+          "name": "TS.A",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+        },
+        {
+          "name": "MODUS",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
+        }
+      ],
+      "stream": "https://kick.com/epldota_en2"
+    },
+    {
+      "game": "dota2",
+      "time": "2026-12-15T08:00:00Z",
+      "league": "CIS Battle",
+      "teams": [
+        {
+          "name": "7Hope eSports",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png"
+        },
+        {
+          "name": "Legends Gaming",
+          "image": ""
+        }
+      ],
+      "stream": "https://www.twitch.tv/cisdota2"
+    },
+    {
+      "game": "dota2",
+      "time": "2026-12-15T10:00:00Z",
+      "league": "EPL Masters",
+      "teams": [
+        {
+          "name": "Z10",
+          "image": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
+        },
+        {
+          "name": "IAC",
+          "image": "https://cdn-api.pandascore.co/images/team/image/129891/161px_inter_active_philippines_202309_allmode.png"
+        }
+      ],
+      "stream": "https://kick.com/epldota_en2"
+    },
+    {
+      "game": "dota2",
+      "time": "2026-12-15T11:00:00Z",
+      "league": "CIS Battle",
+      "teams": [
+        {
+          "name": "MODUS",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
+        },
+        {
+          "name": "LVLUP",
+          "image": "https://cdn-api.pandascore.co/images/team/image/1948/t11113.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/cisdota2"
     },
     {
       "game": "valorant",
@@ -455,6 +443,22 @@
         }
       ],
       "stream": "https://www.twitch.tv/valorant_emea"
+    },
+    {
+      "game": "valorant",
+      "time": "2026-12-19T05:00:00Z",
+      "league": "Gwangju Esports Series",
+      "teams": [
+        {
+          "name": "NS",
+          "image": "https://cdn-api.pandascore.co/images/team/image/132692/nongshim_red_forcelogo_square.png"
+        },
+        {
+          "name": "RRQ",
+          "image": "https://cdn-api.pandascore.co/images/team/image/130638/600px_rex_regum_qeon_allmode.png"
+        }
+      ],
+      "stream": ""
     },
     {
       "game": "lol",
