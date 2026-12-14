@@ -169,3 +169,9 @@ supabase.sql        Database schema and RLS/storage policies
 - Capture screenshots of the home page, game catalogue, game detail, article, and admin workflow.
 - Add team names, student IDs, repository URL, and deployed URL to the CPIT-405 report.
 - Demonstrate the project during the final lecture as required by the course brief.
+## Team
+
+| Name | Student ID |
+|---|---|
+| Hamad Binafif | 2337935 |
+| Mohammed Khalid Bahassn | 2242126 |
