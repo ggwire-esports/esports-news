@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-16T08:18:42.596Z",
+  "updatedAt": "2026-12-16T20:40:36.246Z",
   "articles": [
+    {
+      "title": "DN SOOPers LoL Team to Hold Season Kick-Off Event on January 9",
+      "description": "SOOP will host the 2027 season kick-off event for its professional esports team, the DN SOOPers League of Legends (LoL) roster, at 2:00 PM on January 9, 2027, at Jamsil DN Colosseum in Seoul.",
+      "url": "https://www.invenglobal.com/articles/30045/dn-soopers-lol-team-to-hold-season-kick-off-event-on-january-9",
+      "image": "https://static.invenglobal.com/upload/image/2026/12/16/i1797393665528456.jpeg",
+      "publishedAt": "2026-12-16T03:59:30Z",
+      "source": "InvenGlobal",
+      "game": "lol"
+    },
     {
       "title": "One of the biggest anti-cheat dominoes has fallen for Linux, and the clock is ticking on the rest",
       "description": "Fortnite runs on Linux now, and the anti-cheat wall is finally cracking",
