@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-18T17:14:52.543Z",
+  "updatedAt": "2026-12-18T21:29:34.162Z",
   "articles": [
+    {
+      "title": "Registration Opens for VALORANT Korea Open Qualifiers",
+      "description": "Riot Games announced that registration for the VALORANT VCT Pacific Stage 1: Korea Open Qualifiers opened on December 18. A total of four qualifiers will take place, with registration running until January 20, 2027.",
+      "url": "https://www.invenglobal.com/articles/30206/registration-opens-for-valorant-korea-open-qualifiers",
+      "image": "https://static.invenglobal.com/upload/image/2026/12/18/i1797582486262101.jpeg",
+      "publishedAt": "2026-12-18T08:26:50Z",
+      "source": "InvenGlobal",
+      "game": "valorant"
+    },
     {
       "title": "BLAST to host 2028 Counter-Strike Major at new Athletics ballpark in Las Vegas",
       "description": "Tournament organiser BLAST has announced that Las Vegas will host a Counter-Strike Major from November 17th to December 3rd 2028, with the arena finals set for the new Las Vegas Athletics Ballpark on the Strip.",
@@ -287,15 +296,6 @@
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22553557/VALORANT_YR1_KeyArt_4k_3_.jpg?w=1600&h=900&fit=crop",
       "publishedAt": "2026-12-07T16:16:15Z",
       "source": "Polygon",
-      "game": "valorant"
-    },
-    {
-      "title": "A little something for those missing Piltover.",
-      "description": "Arcane may be over, but Riot and animation studio Fortiche are teaming up again on an upcoming Valorant short film that’s expected to debut next month. You can get a very brief tease of it right now.\n[Media: https://twitter.com/VALORANT/status/2129938982070788173]",
-      "url": "https://www.theverge.com/entertainment/1051214/a-little-something-for-those-missing-piltover",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
-      "publishedAt": "2026-12-07T14:38:03Z",
-      "source": "The Verge",
       "game": "valorant"
     },
     {
