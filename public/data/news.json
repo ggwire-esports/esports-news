@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-18T03:34:14.583Z",
+  "updatedAt": "2026-12-18T11:52:18.047Z",
   "articles": [
+    {
+      "title": "Team Heretics signs chloric, hiro and Jamelinho213 for VALORANT 2027",
+      "description": "Team Heretics has signed 'chloric', 'hiro' and 'Jamelinho213' for its 2027 VALORANT roster, with chloric named as the team's new in-game leader (IGL).",
+      "url": "https://www.invenglobal.com/articles/30164/team-heretics-signs-chloric-hiro-and-jamelinho213-for-valorant-2027",
+      "image": "https://static.invenglobal.com/upload/image/2026/12/17/r1797537037051525.jpeg",
+      "publishedAt": "2026-12-17T19:53:45Z",
+      "source": "InvenGlobal",
+      "game": "valorant"
+    },
+    {
+      "title": "Jumanji: Open World takes over Roblox and Fortnite Brainrot games",
+      "description": "The film will take over Steal a Brainrot on Roblox and Steal the Brainrot on Fortnite for 24 hours on December 19th, ahead of its release in theatres on December 25th.",
+      "url": "https://www.invenglobal.com/articles/30162/jumanji-open-world-takes-over-roblox-and-fortnite-brainrot-games",
+      "image": "https://static.invenglobal.com/upload/image/2026/12/17/r1797534761589596.jpeg",
+      "publishedAt": "2026-12-17T19:14:17Z",
+      "source": "InvenGlobal",
+      "game": "fortnite"
+    },
+    {
+      "title": "Doomsday' Comes to Fortnite (Gaming News Roundup)",
+      "description": "Doomsday is coming to Fortnite. Starting Dec. 17, players can battle on the new Doomsday Island in Fortnite Reload for \"Avengers: Doosmday.\"",
+      "url": "https://variety.com/2026/digital/news/gaming-news-roundup-week-december-14-1236976812/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Avengers-Doomsday-Fortnite.jpg?w=1000&h=563&crop=1",
+      "publishedAt": "2026-12-17T17:43:00Z",
+      "source": "Variety",
+      "game": "fortnite"
+    },
+    {
+      "title": "Save up to 61% on LEGO Fortnite sets for the rest of the day: KIT hits new $88 low, more from $7",
+      "description": "As part of Best Buy’s 12 Days of Gaming deals, the marketplace is offering a 24-hour period to score up...",
+      "url": "https://9to5toys.com/2026/12/17/lego-fortnite-sets-kit/",
+      "image": "https://9to5toys.com/wp-content/uploads/sites/5/2026/12/LEGO-Fortnite-Kit.webp?resize=1200,628",
+      "publishedAt": "2026-12-17T16:35:43Z",
+      "source": "9to5Toys",
+      "game": "fortnite"
+    },
+    {
+      "title": "Sony Pictures' Jumanji: Open World Takes Over Steal a Brainrot on Roblox and Steal the Brainrot on Fortnite Ahead of Christmas Day Release",
+      "description": "SANTA MONICA, Calif., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Superplanet Media, the play-first advertising and media activation business of Superplanet, Inc. (Nasdaq: SUPA), and Chartis, the leading user-generated content (UGC) games and media company, today announced a global, first-to-market Jumanji: Open World activation across Roblox and Fortnite launching on December 19. The campaign integrates the film into two of UGC gaming's most popular experiences, Steal a Brainrot on Roblox and Steal the Brainrot on Fortnite, reaching a combined audience of 13 million total daily plays. Building on the franchise's signature premise of bringing the world of gaming to life, the activation extends the Jumanji adventure beyond the big screen, giving fans new ways to engage with the film's characters and world through interactive gameplay and exclusive content. The highly anticipated third and final chapter of the franchise arrives in theaters Christmas Day.",
+      "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/sony-pictures-jumanji-open-world-takes-over-steal-a-brainrot-on-roblox-and-steal-the-brainrot-on-fortnite-ahead-of-christmas-day-release/2493798",
+      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/17/1399216.jpg",
+      "publishedAt": "2026-12-17T16:18:44Z",
+      "source": "The Manila Times",
+      "game": "fortnite"
+    },
+    {
+      "title": "Jumanji Open World Sets Fortnite, Roblox Collabs With Steal a Brainrot",
+      "description": "Sony's \"Jumanji: Open World\" is launching an integration across Fortnite and Roblox in partnership with the \"Steal a Brainrot\" game creator.",
+      "url": "https://variety.com/2026/film/news/jumanji-open-world-fortnite-roblox-steal-a-brainrot-1236976895/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Jumanji-Fortnite-Roblox.jpg?w=1000&h=563&crop=1",
+      "publishedAt": "2026-12-17T16:00:00Z",
+      "source": "Variety",
+      "game": "fortnite"
+    },
     {
       "title": "Lord Of The Rings X Fortnite Crossover Confirmed In New Leak",
       "description": "Unsurprisingly, a leak has pointed to a Lord of the Rings crossover happening in Fortnite in the near future.",
@@ -47,42 +101,6 @@
       "game": "fortnite"
     },
     {
-      "title": "Fortnite Winterfest 2026 Patch Notes - Everything New in Update 44.10",
-      "description": "The Fortnite Winterfest 2026 update 44.10 patch notes reveal 14 free presents, a new Post Malone boss, new Sprites, and major Infinite nerfs.",
-      "url": "https://www.vice.com/en/article/fortnite-winterfest-2026-patch-notes-everything-new-in-update-44-10/",
-      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Fortnite-Winterfest-2026-Update-44.10-Patch-Notes.jpg?w=1280",
-      "publishedAt": "2026-12-17T13:00:20Z",
-      "source": "VICE",
-      "game": "fortnite"
-    },
-    {
-      "title": "All 22 New Fortnite Sprites Added in Winterfest 2026 Update",
-      "description": "Fortnite Winterfest 2026 adds 22 new Sprites. Here’s the full list of new Sprites, their powers and all Frozen variants in v44.10.",
-      "url": "https://www.vice.com/en/article/all-22-new-fortnite-sprites-winterfest-2026/",
-      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/All-22-New-Fortnite-Sprites-Added-in-Winterfest-2026-Update.jpg?w=1280",
-      "publishedAt": "2026-12-17T12:04:53Z",
-      "source": "VICE",
-      "game": "fortnite"
-    },
-    {
-      "title": "All 14 Fortnite Winterfest 2026 Presents Revealed - What’s Inside Every Gift",
-      "description": "All 14 Fortnite Winterfest 2026 presents revealed. Find out what's inside every gift and how to unlock the free Tanker and Snaffle skins.",
-      "url": "https://www.vice.com/en/article/fortnite-winterfest-2026-presents-all-gifts-free-rewards/",
-      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/All-14-Fortnite-Winterfest-2026-Presents-Revealed-Whats-Inside-Every-Gift.jpg?w=1280",
-      "publishedAt": "2026-12-17T11:26:45Z",
-      "source": "VICE",
-      "game": "fortnite"
-    },
-    {
-      "title": "The Lord of the Rings Is Coming to Fortnite, According to Leaks",
-      "description": "Epic Games could bring Lord of the Rings, one of the most beloved fantasy worlds, to Fortnite this Winterfest.",
-      "url": "https://www.polygon.com/fortnite-the-lord-of-the-rings-lotr-collab-leak/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/image-4.png?w=1200&h=675&fit=crop",
-      "publishedAt": "2026-12-17T11:08:45Z",
-      "source": "Polygon",
-      "game": "fortnite"
-    },
-    {
       "title": "ProVen Growth and Income VCT plc: Suspension of Listing",
       "description": "ProVen Growth and Income VCT plc ('PGI') (LEI: 213800K1RM776QM8XG84)",
       "url": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/proven-growth-and-income-vct-plc-suspension-of-listing/2493266",
@@ -90,15 +108,6 @@
       "publishedAt": "2026-12-17T07:41:36Z",
       "source": "The Manila Times",
       "game": "valorant"
-    },
-    {
-      "title": "Is Fortnite down (December 17, 2026)? v44.10 update server maintenance details",
-      "description": "Fortnite's scheduled downtime is coming. The v44.10 update, the first major patch of Infinite Season 1, arrives on Thursday, December 17, 2026.",
-      "url": "https://timesofindia.indiatimes.com/sports/esports/fortnite/is-fortnite-down-december-17-2026-v44-10-update-server-maintenance-details/articleshow/136798514.cms",
-      "image": "https://static.toiimg.com/thumb/msid-136799036,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "publishedAt": "2026-12-16T17:24:00Z",
-      "source": "Times of India",
-      "game": "fortnite"
     },
     {
       "title": "ESL to use Team Selected Seeding at all Tier 1 CS2 events in 2027",
@@ -269,15 +278,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
       "publishedAt": "2026-12-07T14:38:03Z",
       "source": "The Verge",
-      "game": "valorant"
-    },
-    {
-      "title": "VARREL Qualifies for VCT Kickoff with Korea Qualifier Victory",
-      "description": "VARREL (VL) defeated Nongshim RedForce (NS) 3-1 in the grand finals to secure a spot in the 2027 VALORANT Champions Tour Pacific Kickoff (hereinafter Kickoff).",
-      "url": "https://www.invenglobal.com/articles/29640/varrel-qualifies-for-vct-kickoff-with-korea-qualifier-victory",
-      "image": "https://static.invenglobal.com/upload/image/2026/12/07/i1796606231259318.jpeg",
-      "publishedAt": "2026-12-07T01:15:18Z",
-      "source": "InvenGlobal",
       "game": "valorant"
     },
     {
