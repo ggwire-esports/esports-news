@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-19T03:28:54.540Z",
+  "updatedAt": "2026-12-19T11:21:11.489Z",
   "articles": [
+    {
+      "title": "FACEIT bans former #1 NA CS2 player '4TAYLOR' in seven-player cheating wave",
+      "description": "Competitive Counter-Strike 2 (CS2) platform FACEIT banned seven players for cheating on December 18th, including former North America #1 Elo player '4TAYLOR' and his teammate 'nexxo'.",
+      "url": "https://www.invenglobal.com/articles/30237/faceit-bans-former-1-na-cs2-player-4taylor-in-seven-player-cheating-wave",
+      "image": "https://static.invenglobal.com/upload/image/2026/12/18/r1797632684500988.jpeg",
+      "publishedAt": "2026-12-18T22:27:46Z",
+      "source": "InvenGlobal",
+      "game": "cs2"
+    },
     {
       "title": "Epic admits \"we messed something up\" as Palworld is pulled from store 3 days after launch, canceling Fortnite crossover last minute in the process",
       "description": "\"Palworld will return to the Epic Games Store soon,\" however",
@@ -251,15 +260,6 @@
       "image": "https://techstartups.com/wp-content/uploads/2026/12/How-I-Trade-in-CS2-Beyond-Steams-Limitations.jpg",
       "publishedAt": "2026-12-10T14:42:14Z",
       "source": "TechStartups.com",
-      "game": "cs2"
-    },
-    {
-      "title": "Nexon Releases New Transcendence Class Sierra in Counter-Strike Online",
-      "description": "Nexon added a new Transcendence Class, 'Sierra', to its FPS game Counter-Strike Online on December 10. This update also includes optimization that boosts the average frame rate of 'Studio Mode' by up to 7 times compared to before.",
-      "url": "https://www.invenglobal.com/articles/29818/nexon-releases-new-transcendence-class-sierra-in-counter-strike-online",
-      "image": "https://static.invenglobal.com/upload/image/2026/12/10/i1796885047938045.jpeg",
-      "publishedAt": "2026-12-10T06:42:47Z",
-      "source": "InvenGlobal",
       "game": "cs2"
     },
     {
