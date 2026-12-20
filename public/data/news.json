@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-19T20:47:25.673Z",
+  "updatedAt": "2026-12-20T03:09:59.209Z",
   "articles": [
+    {
+      "title": "Fortnite makes parents responsible for their kids’ actions including purchases: Here’s what you should know about the new terms before they become effective on Jan 21",
+      "description": "Parents accepting Epic Games’ updated terms take responsibility for children’s gameplay and account transactions from January 21, 2027. The policy spans Fortnite, Fall Guys and Rocket League, including purchases, V-Bucks redemptions and accounts minors create later. It revises arbitration for claims involving 25 or more people, with a 30-day opt-out window available in writing. The changes follow Epic’s 2022 settlement with the Federal Trade Commission.",
+      "url": "https://economictimes.indiatimes.com/world/us/fortnite-makes-parents-responsible-for-their-kids-actions-including-purchases-heres-what-you-should-know-about-the-new-terms-before-they-become-effective-on-jan-21/articleshow/136879561.cms",
+      "image": "https://img.etimg.com/thumb/width-1200,height-675,imgsize-42880,resizemode-75,msid-136879561/world/us/fortnite-makes-parents-responsible-for-their-kids-actions-including-purchases-heres-what-you-should-know-about-the-new-terms-before-they-become-effective-on-jan-21.jpg",
+      "publishedAt": "2026-12-19T14:56:34Z",
+      "source": "The Economic Times",
+      "game": "rocket-league"
+    },
+    {
+      "title": "Fortnite Power Hour Today (December 19) - Infinite Hours Schedule",
+      "description": "What time is Fortnite Power Hour today? Check the December 19 Infinite Hours schedule, start times, boosted Sprites, and Double XP bonuses.",
+      "url": "https://www.vice.com/en/article/ortnite-power-hour-today-infinite-hours-schedule-december-19-2026/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Fortnite-Power-Hour-Today-December-19-Infinite-Hours-Schedule.png?w=1280",
+      "publishedAt": "2026-12-19T13:10:16Z",
+      "source": "VICE",
+      "game": "fortnite"
+    },
     {
       "title": "Fortnite Infinite Hours (December 19, 2026): Timings for all regions",
       "description": "Fortnite players are in for a full day of bonus rewards this Saturday.",
@@ -116,24 +134,6 @@
       "image": "https://variety.com/wp-content/uploads/2026/12/Avengers-Doomsday-Fortnite.jpg?w=1000&h=563&crop=1",
       "publishedAt": "2026-12-17T17:43:00Z",
       "source": "Variety",
-      "game": "fortnite"
-    },
-    {
-      "title": "Save up to 61% on LEGO Fortnite sets for the rest of the day: KIT hits new $88 low, more from $7",
-      "description": "As part of Best Buy’s 12 Days of Gaming deals, the marketplace is offering a 24-hour period to score up...",
-      "url": "https://9to5toys.com/2026/12/17/lego-fortnite-sets-kit/",
-      "image": "https://9to5toys.com/wp-content/uploads/sites/5/2026/12/LEGO-Fortnite-Kit.webp?resize=1200,628",
-      "publishedAt": "2026-12-17T16:35:43Z",
-      "source": "9to5Toys",
-      "game": "fortnite"
-    },
-    {
-      "title": "Sony Pictures' Jumanji: Open World Takes Over Steal a Brainrot on Roblox and Steal the Brainrot on Fortnite Ahead of Christmas Day Release",
-      "description": "SANTA MONICA, Calif., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Superplanet Media, the play-first advertising and media activation business of Superplanet, Inc. (Nasdaq: SUPA), and Chartis, the leading user-generated content (UGC) games and media company, today announced a global, first-to-market Jumanji: Open World activation across Roblox and Fortnite launching on December 19. The campaign integrates the film into two of UGC gaming's most popular experiences, Steal a Brainrot on Roblox and Steal the Brainrot on Fortnite, reaching a combined audience of 13 million total daily plays. Building on the franchise's signature premise of bringing the world of gaming to life, the activation extends the Jumanji adventure beyond the big screen, giving fans new ways to engage with the film's characters and world through interactive gameplay and exclusive content. The highly anticipated third and final chapter of the franchise arrives in theaters Christmas Day.",
-      "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/sony-pictures-jumanji-open-world-takes-over-steal-a-brainrot-on-roblox-and-steal-the-brainrot-on-fortnite-ahead-of-christmas-day-release/2493798",
-      "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/17/1399216.jpg",
-      "publishedAt": "2026-12-17T16:18:44Z",
-      "source": "The Manila Times",
       "game": "fortnite"
     },
     {
@@ -331,15 +331,6 @@
       "url": "https://www.invenglobal.com/articles/28993/skewmond-leaves-g2-esports-and-joins-karmine-corp-for-2027",
       "image": "https://static.invenglobal.com/upload/image/2026/11/23/r1795456776782454.jpeg",
       "publishedAt": "2026-11-23T16:51:18Z",
-      "source": "InvenGlobal",
-      "game": "lol"
-    },
-    {
-      "title": "Zeus parts ways with Hanwha Life Esports after two seasons",
-      "description": "Hanwha Life Esports (HLE) has ended its contract with top laner Choi 'Zeus' Woo-je, the League of Legends Champions Korea (LCK) organisation announced on X (formerly Twitter) on November 18th.",
-      "url": "https://www.invenglobal.com/articles/28809/zeus-parts-ways-with-hanwha-life-esports-after-two-seasons",
-      "image": "https://static.invenglobal.com/upload/image/2026/11/19/r1795053501672223.jpeg",
-      "publishedAt": "2026-11-19T01:59:57Z",
       "source": "InvenGlobal",
       "game": "lol"
     }
