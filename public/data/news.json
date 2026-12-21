@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-21T13:57:50.415Z",
+  "updatedAt": "2026-12-21T23:57:47.868Z",
   "articles": [
+    {
+      "title": "Classic Peter Griffin Finally Comes to Fortnite",
+      "description": "A new batch of Family Guy skins is now available in Fortnite, and it includes the classic version of Peter Griffin.",
+      "url": "https://www.polygon.com/fortnite-family-guy-classic-peter-griffin-skin/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25125223/924733706.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-21T10:46:54Z",
+      "source": "Polygon",
+      "game": "fortnite"
+    },
+    {
+      "title": "Nexon Concludes Counter-Strike Online 'Midnight Hangout' Event",
+      "description": "Nexon announced on December 21 that it concluded the offline event \"MIDNIGHT HANGOUT\" for its FPS game Counter-Strike Online (CSO) on December 19.",
+      "url": "https://www.invenglobal.com/articles/30291/nexon-concludes-counter-strike-online-midnight-hangout-event",
+      "image": "https://static.invenglobal.com/upload/image/2026/12/21/i1797830287563790.jpeg",
+      "publishedAt": "2026-12-21T05:16:35Z",
+      "source": "InvenGlobal",
+      "game": "cs2"
+    },
     {
       "title": "NickEh30 Names the One Main Thing Avengers Doomsday Failed to Get Right",
       "description": "Fortnite streamer NickEh30 has shared his spoiler-free review of Avengers: Doomsday, rating it 8.4 despite pointing out plot holes, questionable fights, and story issues.",
@@ -128,15 +146,6 @@
       "game": "valorant"
     },
     {
-      "title": "Jumanji: Open World takes over Roblox and Fortnite Brainrot games",
-      "description": "The film will take over Steal a Brainrot on Roblox and Steal the Brainrot on Fortnite for 24 hours on December 19th, ahead of its release in theatres on December 25th.",
-      "url": "https://www.invenglobal.com/articles/30162/jumanji-open-world-takes-over-roblox-and-fortnite-brainrot-games",
-      "image": "https://static.invenglobal.com/upload/image/2026/12/17/r1797534761589596.jpeg",
-      "publishedAt": "2026-12-17T19:14:17Z",
-      "source": "InvenGlobal",
-      "game": "fortnite"
-    },
-    {
       "title": "ProVen Growth and Income VCT plc: Suspension of Listing",
       "description": "ProVen Growth and Income VCT plc ('PGI') (LEI: 213800K1RM776QM8XG84)",
       "url": "https://www.manilatimes.net/2026/12/17/tmt-newswire/globenewswire/proven-growth-and-income-vct-plc-suspension-of-listing/2493266",
@@ -252,15 +261,6 @@
       "publishedAt": "2026-12-11T04:14:06Z",
       "source": "InvenGlobal",
       "game": "valorant"
-    },
-    {
-      "title": "How I Trade in CS2: Beyond Steam’s Limitations",
-      "description": "Steam was the first place most Counter-Strike fans bought and sold cosmetics, and I am no exception. Everything was linked to my gaming account, and I knew how it all worked. As my collection grew, I wanted a better way to trade CS2 skins—one that didn’t rely on a single marketplace for every transaction. I use several",
-      "url": "https://techstartups.com/2026/12/10/how-i-trade-in-cs2-beyond-steams-limitations/",
-      "image": "https://techstartups.com/wp-content/uploads/2026/12/How-I-Trade-in-CS2-Beyond-Steams-Limitations.jpg",
-      "publishedAt": "2026-12-10T14:42:14Z",
-      "source": "TechStartups.com",
-      "game": "cs2"
     },
     {
       "title": "SOOP to Broadcast 3 Valorant Offseason Tournaments",
