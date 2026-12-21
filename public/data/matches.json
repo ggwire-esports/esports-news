@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:59:14.768Z",
+  "updatedAt": "2026-12-21T03:33:02.274Z",
   "matches": [
     {
       "game": "cs2",
@@ -16,94 +16,6 @@
         }
       ],
       "stream": "https://kick.com/fiesta_cs"
-    },
-    {
-      "game": "valorant",
-      "time": "2026-12-20T20:00:00Z",
-      "league": "SEN City Classic",
-      "teams": [
-        {
-          "name": "SEN",
-          "image": "https://cdn-api.pandascore.co/images/team/image/128472/600px_sentinels_logo.png"
-        },
-        {
-          "name": "FNC",
-          "image": "https://cdn-api.pandascore.co/images/team/image/128537/900px_fnatic_2020.png"
-        }
-      ],
-      "stream": "https://www.youtube.com/watch?v=V_jknLfov5s"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-20T21:30:00Z",
-      "league": "EPL Masters",
-      "teams": [
-        {
-          "name": "TS.A",
-          "image": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-        },
-        {
-          "name": "MODUS",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
-        }
-      ],
-      "stream": "https://kick.com/epldota_en2"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-20T21:45:00Z",
-      "league": "CCT Europe",
-      "teams": [
-        {
-          "name": "FOR",
-          "image": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png"
-        },
-        {
-          "name": "ENCELADE",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139625/68px_encelade_allmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/rolexcs2"
-    },
-    {
-      "game": "valorant",
-      "time": "2026-12-20T22:30:00Z",
-      "league": "SEN City Classic",
-      "teams": [
-        {
-          "name": "100T",
-          "image": "https://cdn-api.pandascore.co/images/team/image/128605/764px_100_thieves_lightmode.png"
-        }
-      ],
-      "stream": "https://www.youtube.com/watch?v=V_jknLfov5s"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-20T23:00:00Z",
-      "league": "Punto Gamers Cup",
-      "teams": [
-        {
-          "name": "SHIN",
-          "image": "https://cdn-api.pandascore.co/images/team/image/135468/241px_shinde_n_lightmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/puntogamers_"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-21T01:30:00Z",
-      "league": "ESEA",
-      "teams": [
-        {
-          "name": "MARS",
-          "image": "https://cdn-api.pandascore.co/images/team/image/136318/123px_marsborne_logo_allmode.png"
-        },
-        {
-          "name": "FV",
-          "image": ""
-        }
-      ],
-      "stream": "https://kick.com/sv_theunknown"
     },
     {
       "game": "dota2",
@@ -362,6 +274,22 @@
       "stream": "https://www.twitch.tv/epc_ru"
     },
     {
+      "game": "dota2",
+      "time": "2026-12-21T16:00:00Z",
+      "league": "Winline Star Series",
+      "teams": [
+        {
+          "name": "Daxak Club",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png"
+        },
+        {
+          "name": "Rostik999 Club",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/winlinestarseries"
+    },
+    {
       "game": "valorant",
       "time": "2026-12-21T17:30:00Z",
       "league": "TESFED Turkish Cup",
@@ -376,6 +304,50 @@
         }
       ],
       "stream": "https://www.twitch.tv/tesfed"
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-21T18:00:00Z",
+      "league": "BetBoom Streamers Battle",
+      "teams": [
+        {
+          "name": "buster",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137741/team_buster_bbsb7_allmode.png"
+        },
+        {
+          "name": "Shadowkek",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137747/533px_team_shadowkek_bbsb5_allmode.png"
+        }
+      ],
+      "stream": "https://www.youtube.com/@betboomesports/live"
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-21T19:00:00Z",
+      "league": "CCT Europe",
+      "teams": [
+        {
+          "name": "DNK",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138729/761px_dnk_2026_allmode.png"
+        },
+        {
+          "name": "ENCELADE",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139625/68px_encelade_allmode.png"
+        }
+      ],
+      "stream": "https://kick.com/cct_cs4"
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-21T21:45:00Z",
+      "league": "CCT Europe",
+      "teams": [
+        {
+          "name": "Haze",
+          "image": ""
+        }
+      ],
+      "stream": "https://kick.com/cct_cs4"
     },
     {
       "game": "valorant",
@@ -450,6 +422,38 @@
         }
       ],
       "stream": "https://www.twitch.tv/valorant_id"
+    },
+    {
+      "game": "valorant",
+      "time": "2027-01-12T10:00:00Z",
+      "league": "VCT",
+      "teams": [
+        {
+          "name": "RRQ",
+          "image": "https://cdn-api.pandascore.co/images/team/image/130638/600px_rex_regum_qeon_allmode.png"
+        },
+        {
+          "name": "GAM",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139672/adonis_marineslogo_square.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/valorant_id"
+    },
+    {
+      "game": "valorant",
+      "time": "2027-01-12T13:00:00Z",
+      "league": "VCT",
+      "teams": [
+        {
+          "name": "SPE",
+          "image": "https://cdn-api.pandascore.co/images/team/image/129076/573px_sharper_esport_2021_allmode.png"
+        },
+        {
+          "name": "XE",
+          "image": "https://cdn-api.pandascore.co/images/team/image/135281/1029px_xipto_esports_2025_allmode.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/valorant_jpn"
     },
     {
       "game": "lol",
