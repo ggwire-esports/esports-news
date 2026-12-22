@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-22T05:45:06.598Z",
+  "updatedAt": "2026-12-22T13:19:04.126Z",
   "articles": [
+    {
+      "title": "Kim Kardashian gets new Fortnite skin with new outfits and cosmetics",
+      "description": "Fortnite has revealed a new Kim Kardashian skin for its Winterfest event, with the reality star appearing in a festive trailer shared by the game.The new skin was set to arrive in the Fortnite Item...",
+      "url": "https://www.thenews.com.pk/latest/1428603-kim-kardashian-gets-new-fortnite-skin-with-new-outfits-and-cosmetics",
+      "image": "https://www.thenews.com.pk/assets/uploads/2026-12-22/1428603_024258_updates.jpg",
+      "publishedAt": "2026-12-21T21:42:00Z",
+      "source": "The News International",
+      "game": "fortnite"
+    },
+    {
+      "title": "Fortnite Kim Kardashian Winterfest Skin Revealed - Release Date and Cosmetics",
+      "description": "The Fortnite Kim Kardashian Winterfest skin has been revealed. Here is its release date, global launch times, and edit styles.",
+      "url": "https://www.vice.com/en/article/fortnite-kim-kardashian-winterfest-skin-release-date/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Fortnite-Kim-Kardashian-Winterfest-Skin-Revealed-Release-Date-and-Cosmetics.jpg?w=1280",
+      "publishedAt": "2026-12-21T17:46:13Z",
+      "source": "VICE",
+      "game": "fortnite"
+    },
     {
       "title": "donk, ZywOo, m0NESY and NiKo among nominees for HLTV Awards 2026 panel honors",
       "description": "HLTV has unveiled the nominees for the Panel and Community categories of the HLTV Awards presented by 1xBet, which will take place in Belgrade, Serbia, on January 9th 2027, with Counter-Strike 2 stars",
@@ -101,15 +119,6 @@
       "game": "fortnite"
     },
     {
-      "title": "Palworld Has Been Indefinitely Removed from the Epic Games Store Ahead of Fortnite Collab",
-      "description": "Just a few hours before the Palworld x Fortnite collab was supposed to drop, the game was removed from the Epic Games Store, seemingly out of nowhere.",
-      "url": "https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/palworld.jpg?w=1600&h=900&fit=crop",
-      "publishedAt": "2026-12-18T10:44:06Z",
-      "source": "Polygon",
-      "game": "fortnite"
-    },
-    {
       "title": "Registration Opens for VALORANT Korea Open Qualifiers",
       "description": "Riot Games announced that registration for the VALORANT VCT Pacific Stage 1: Korea Open Qualifiers opened on December 18. A total of four qualifiers will take place, with registration running until January 20, 2027.",
       "url": "https://www.invenglobal.com/articles/30206/registration-opens-for-valorant-korea-open-qualifiers",
@@ -135,15 +144,6 @@
       "publishedAt": "2026-12-18T03:30:00Z",
       "source": "Variety",
       "game": "cs2"
-    },
-    {
-      "title": "Epic Games refunds and gifts Palworld for free after Fortnite Depresso outfit mix-up",
-      "description": "Epic Games has pulled Palworld from the Epic Games Store and said it will refund everyone who bought the game while gifting it to them for free, after failing to deliver a promised Fortnite cosmetic.",
-      "url": "https://www.invenglobal.com/articles/30194/epic-games-refunds-and-gifts-palworld-for-free-after-fortnite-depresso-outfit-mix-up",
-      "image": "https://static.invenglobal.com/upload/image/2026/12/18/r1797562214549279.png",
-      "publishedAt": "2026-12-18T02:51:13Z",
-      "source": "InvenGlobal",
-      "game": "fortnite"
     },
     {
       "title": "Team Heretics signs chloric, hiro and Jamelinho213 for VALORANT 2027",
