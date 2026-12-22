@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-21T23:57:47.868Z",
+  "updatedAt": "2026-12-22T05:45:06.598Z",
   "articles": [
+    {
+      "title": "donk, ZywOo, m0NESY and NiKo among nominees for HLTV Awards 2026 panel honors",
+      "description": "HLTV has unveiled the nominees for the Panel and Community categories of the HLTV Awards presented by 1xBet, which will take place in Belgrade, Serbia, on January 9th 2027, with Counter-Strike 2 stars",
+      "url": "https://www.invenglobal.com/articles/30306/donk-zywoo-m0nesy-and-niko-among-nominees-for-hltv-awards-2026-panel-honors",
+      "image": "https://static.invenglobal.com/upload/image/2026/12/21/i1797868547007033.jpeg",
+      "publishedAt": "2026-12-21T15:55:49Z",
+      "source": "InvenGlobal",
+      "game": "cs2"
+    },
+    {
+      "title": "Fortnite Winterfest Teen Titans Skins Revealed - Raven Returns After Nearly 6 Years",
+      "description": "All five Fortnite Winterfest Teen Titans skins have leaked, including Raven. Here is when the new DC crossover is expected to arrive in the Item Shop.",
+      "url": "https://www.vice.com/en/article/fortnite-winterfest-teen-titans-skins-release-date/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Fortnite-Winterfest-Teen-Titans-Skins-Revealed-Raven-Returns-After-Nearly-6-Years.jpg?w=1280",
+      "publishedAt": "2026-12-21T15:27:14Z",
+      "source": "VICE",
+      "game": "fortnite"
+    },
+    {
+      "title": "Epic CEO defends Fortnite AI training restrictions amid criticism",
+      "description": "Epic Games CEO Tim Sweeney has defended the company's decision to prohibit people from using Fortnite content, aiming to train the cutting-edge artificial intelligence -powered models, following...",
+      "url": "https://www.thenews.com.pk/latest/1428553-epic-ceo-defends-fortnite-ai-training-restrictions-amid-criticism",
+      "image": "https://www.thenews.com.pk/assets/uploads/2026-12-21/1428553_062056_updates.jpg",
+      "publishedAt": "2026-12-21T13:38:00Z",
+      "source": "The News International",
+      "game": "fortnite"
+    },
     {
       "title": "Classic Peter Griffin Finally Comes to Fortnite",
       "description": "A new batch of Family Guy skins is now available in Fortnite, and it includes the classic version of Peter Griffin.",
@@ -119,24 +146,6 @@
       "game": "fortnite"
     },
     {
-      "title": "‘You’d be silly not to use AI’: Fortnite’s creators push back",
-      "description": "After criticism from players, Epic Games is forcefully defending its use of artificial intelligence in game design, animation and art.",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/youd-be-silly-not-to-use-ai-fortnites-creators-push-back",
-      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4266420.jpg",
-      "publishedAt": "2026-12-18T02:00:00Z",
-      "source": "The Star",
-      "game": "fortnite"
-    },
-    {
-      "title": "Here's How You Can Get the Free Park Day Peely Skin on Fortnite",
-      "description": "Fortnite is offering a free Peely skin to those who link their MyDisney and Epic Games accounts.",
-      "url": "https://wdwnt.com/2026/12/how-you-can-get-the-free-park-day-peely-skin-on-fortnite/",
-      "image": "https://r2-media.wdwnt.com/2026/12/free_peely_skin_fortnite_disney-cover.png",
-      "publishedAt": "2026-12-18T00:30:00Z",
-      "source": "wdwnt.com",
-      "game": "fortnite"
-    },
-    {
       "title": "Team Heretics signs chloric, hiro and Jamelinho213 for VALORANT 2027",
       "description": "Team Heretics has signed 'chloric', 'hiro' and 'Jamelinho213' for its 2027 VALORANT roster, with chloric named as the team's new in-game leader (IGL).",
       "url": "https://www.invenglobal.com/articles/30164/team-heretics-signs-chloric-hiro-and-jamelinho213-for-valorant-2027",
@@ -233,15 +242,6 @@
       "image": "https://www.europesays.com/wp-content/uploads/2026/12/1797028928.jpeg",
       "publishedAt": "2026-12-11T22:42:06Z",
       "source": "EUROPE SAYS",
-      "game": "cs2"
-    },
-    {
-      "title": "Shunning engines, working on puzzles and staying off Counter-Strike: How Sindarov became chess' newest king",
-      "description": "Till the end of 2024, Javokhir, while already being a very strong GM, wasn't as hardworking as some of the other players at the elite level. As soon as 2025 daw",
-      "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/11/shunning-engines-working-on-puzzles-and-staying-off-counter-strike-how-sindarov-became-chess-newest-king",
-      "image": "https://cf-images.assettype.com/newindianexpress%2F2026-12-11%2Fwh541hzg%2FSindarov-MichalWalusza.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-      "publishedAt": "2026-12-11T18:04:37Z",
-      "source": "The New Indian Express",
       "game": "cs2"
     },
     {

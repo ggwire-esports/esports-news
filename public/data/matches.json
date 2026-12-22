@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:57:49.428Z",
+  "updatedAt": "2026-12-22T05:45:08.995Z",
   "matches": [
     {
       "game": "cs2",
@@ -101,7 +101,16 @@
       "game": "cs2",
       "time": "2026-12-22T12:00:00Z",
       "league": "BetBoom Streamers Battle",
-      "teams": [],
+      "teams": [
+        {
+          "name": "CHO",
+          "image": ""
+        },
+        {
+          "name": "AUNK",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138880/533px_team_aunkere_bbsb5_allmode.png"
+        }
+      ],
       "stream": "https://www.youtube.com/@betboomesports/live"
     },
     {
@@ -204,7 +213,16 @@
       "game": "cs2",
       "time": "2026-12-22T15:00:00Z",
       "league": "BetBoom Streamers Battle",
-      "teams": [],
+      "teams": [
+        {
+          "name": "OverDrive",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137745/533px_team_over_drive_bbsb5_allmode.png"
+        },
+        {
+          "name": "Shadowkek",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137747/533px_team_shadowkek_bbsb5_allmode.png"
+        }
+      ],
       "stream": "https://www.youtube.com/@betboomesports/live"
     },
     {
@@ -259,7 +277,12 @@
       "game": "cs2",
       "time": "2026-12-22T18:00:00Z",
       "league": "BetBoom Streamers Battle",
-      "teams": [],
+      "teams": [
+        {
+          "name": "Solo",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139798/team_solo_bbsb7_allmode.png"
+        }
+      ],
       "stream": "https://www.youtube.com/@betboomesports/live"
     },
     {
