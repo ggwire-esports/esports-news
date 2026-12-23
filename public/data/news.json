@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-23T04:23:08.425Z",
+  "updatedAt": "2026-12-23T12:57:53.510Z",
   "articles": [
+    {
+      "title": "After asking employees to stop writing code manually, Fortnite maker Epic Games faces ‘hypocrisy’ criticism for banning AI training on its games, CEO Tim Sweeney defends company, saying: ‘You're readi",
+      "description": "Epic Games CEO Tim Sweeney has responded to ‘hypocrisy’ criticism against the company.",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/after-asking-employees-to-stop-writing-code-manually-fortnite-maker-epic-games-faces-hypocrisy-criticism-for-banning-ai-training-on-its-games-ceo-tim-sweeney-defends-company-saying-youre-reading-more-into/articleshow/136960990.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136961021,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-22T18:27:00Z",
+      "source": "Times of India",
+      "game": "fortnite"
+    },
+    {
+      "title": "Fortnite Smiling Friends Skins Revealed - Release Date and Pricing",
+      "description": "The Smiling Friends Fortnite skins have been revealed. Here is the release date, Item Shop reset time, expected V-Bucks pricing and every new cosmetic.",
+      "url": "https://www.vice.com/en/article/smiling-friends-fortnite-skins-release-date-pricing/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Fortnite-Smiling-Friends-Skins-Revealed-Release-Date-and-Pricing.png?w=1280",
+      "publishedAt": "2026-12-22T18:13:55Z",
+      "source": "VICE",
+      "game": "fortnite"
+    },
     {
       "title": "Fortnite, Marvel Rivals and More",
       "description": "It's no secret that Disney made one of its biggest marketing pushes of all time for the release of \"Avengers: Doomsday\" last week.",
@@ -90,15 +108,6 @@
       "publishedAt": "2026-12-21T05:16:35Z",
       "source": "InvenGlobal",
       "game": "cs2"
-    },
-    {
-      "title": "NickEh30 Names the One Main Thing Avengers Doomsday Failed to Get Right",
-      "description": "Fortnite streamer NickEh30 has shared his spoiler-free review of Avengers: Doomsday, rating it 8.4 despite pointing out plot holes, questionable fights, and story issues.",
-      "url": "https://sports.ndtv.com/us/us-streamers/nickeh30-names-the-one-main-thing-avengers-doomsday-failed-to-get-right-12490739",
-      "image": "https://c.ndtvimg.com/2026-11/kjdupwg0o_nickeh30_625x300_27_November_26.png?im=FitAndFill,algorithm=dnn,width=1600,height=900",
-      "publishedAt": "2026-12-20T13:28:30Z",
-      "source": "NDTV Sports",
-      "game": "fortnite"
     },
     {
       "title": "Fortnite makes parents responsible for their kids’ actions including purchases: Here’s what you should know about the new terms before they become effective on Jan 21",
