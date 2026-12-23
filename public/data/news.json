@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-22T22:41:26.170Z",
+  "updatedAt": "2026-12-23T04:23:08.425Z",
   "articles": [
+    {
+      "title": "Fortnite, Marvel Rivals and More",
+      "description": "It's no secret that Disney made one of its biggest marketing pushes of all time for the release of \"Avengers: Doomsday\" last week.",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-game-tie-ins-fortnite-marvel-rivals-1236981866/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Marvel-Strike-Force_Doctor-Doom.jpg?w=1000&h=563&crop=1",
+      "publishedAt": "2026-12-22T16:06:21Z",
+      "source": "Variety",
+      "game": "fortnite"
+    },
+    {
+      "title": "Fortnite, Marvel Rivals and More",
+      "description": "It's no secret that Disney made one of its biggest marketing pushes of all time for the release of \"Avengers: Doomsday\" last week.",
+      "url": "https://variety.com/2026/gaming/news/avengers-doomsday-game-tie-ins-fortnite-marvel-rivals-1236981866/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Marvel-Strike-Force_Doctor-Doom.jpg?w=1000&h=563&crop=1",
+      "publishedAt": "2026-12-22T16:06:21Z",
+      "source": "Variety",
+      "game": "fortnite"
+    },
     {
       "title": "Stable Ronaldo’s AI Agent Junior Defeats Lacy’s Jarvis In Fortnite 1v1 After Lacy’s \"Tony Stark Of Streaming\" Comment",
       "description": "Stable Ronaldo’s AI agent Junior defeated Lacy’s Jarvis in a Fortnite 1v1, as the two streamers put their OpenAI Skydive-powered creations to the test.",
@@ -90,24 +108,6 @@
       "publishedAt": "2026-12-19T14:56:34Z",
       "source": "The Economic Times",
       "game": "rocket-league"
-    },
-    {
-      "title": "Fortnite Power Hour Today (December 19) - Infinite Hours Schedule",
-      "description": "What time is Fortnite Power Hour today? Check the December 19 Infinite Hours schedule, start times, boosted Sprites, and Double XP bonuses.",
-      "url": "https://www.vice.com/en/article/ortnite-power-hour-today-infinite-hours-schedule-december-19-2026/",
-      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Fortnite-Power-Hour-Today-December-19-Infinite-Hours-Schedule.png?w=1280",
-      "publishedAt": "2026-12-19T13:10:16Z",
-      "source": "VICE",
-      "game": "fortnite"
-    },
-    {
-      "title": "Fortnite Infinite Hours (December 19, 2026): Timings for all regions",
-      "description": "Fortnite players are in for a full day of bonus rewards this Saturday.",
-      "url": "https://timesofindia.indiatimes.com/sports/esports/fortnite/fortnite-infinite-hours-december-19-2026-timings-for-all-regions/articleshow/136871496.cms",
-      "image": "https://static.toiimg.com/thumb/msid-136871530,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "publishedAt": "2026-12-19T07:30:00Z",
-      "source": "Times of India",
-      "game": "fortnite"
     },
     {
       "title": "FACEIT bans former #1 NA CS2 player '4TAYLOR' in seven-player cheating wave",

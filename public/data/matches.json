@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:41:28.442Z",
+  "updatedAt": "2026-12-23T04:23:10.467Z",
   "matches": [
     {
       "game": "cs2",
@@ -162,22 +162,6 @@
     {
       "game": "dota2",
       "time": "2026-12-23T10:00:00Z",
-      "league": "Winline Star Series",
-      "teams": [
-        {
-          "name": "KC",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png"
-        },
-        {
-          "name": "Cooman Club",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139233/cooman_club.png"
-        }
-      ],
-      "stream": ""
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-23T10:00:00Z",
       "league": "EPL Masters",
       "teams": [
         {
@@ -286,6 +270,22 @@
         }
       ],
       "stream": "https://www.twitch.tv/SpikeseriesTR"
+    },
+    {
+      "game": "dota2",
+      "time": "2026-12-23T15:00:00Z",
+      "league": "Esports Pro Circuit ",
+      "teams": [
+        {
+          "name": "ECP",
+          "image": ""
+        },
+        {
+          "name": "P-",
+          "image": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/epc_ru"
     },
     {
       "game": "valorant",
