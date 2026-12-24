@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:03:34.858Z",
+  "updatedAt": "2026-12-24T22:25:18.548Z",
   "matches": [
     {
       "game": "cs2",
@@ -16,214 +16,6 @@
         }
       ],
       "stream": "https://kick.com/fiesta_cs"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-24T13:00:00Z",
-      "league": "Winline Star Series",
-      "teams": [
-        {
-          "name": "KC",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png"
-        },
-        {
-          "name": "Cooman Club",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139233/cooman_club.png"
-        }
-      ],
-      "stream": ""
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-24T13:00:00Z",
-      "league": "Winline Star Series",
-      "teams": [
-        {
-          "name": "GPK Club",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png"
-        },
-        {
-          "name": "Rostikfacekid Club",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/winlinestarseries"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-24T13:00:00Z",
-      "league": "EPL Masters",
-      "teams": [
-        {
-          "name": "LEGION",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png"
-        },
-        {
-          "name": "YeS",
-          "image": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
-        }
-      ],
-      "stream": "https://kick.com/epldota_en2"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-24T13:45:00Z",
-      "league": "LG UltraGear Cup",
-      "teams": [
-        {
-          "name": "LUN",
-          "image": ""
-        },
-        {
-          "name": "Y27",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/myskill_top"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-24T14:00:00Z",
-      "league": "CIS Battle",
-      "teams": [
-        {
-          "name": "MODUS",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
-        },
-        {
-          "name": "GGS",
-          "image": ""
-        }
-      ],
-      "stream": "https://www.twitch.tv/cisdota2"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-24T15:00:00Z",
-      "league": "BetBoom Streamers Battle",
-      "teams": [
-        {
-          "name": "AUNK",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138880/533px_team_aunkere_bbsb5_allmode.png"
-        },
-        {
-          "name": "Shadowkek",
-          "image": "https://cdn-api.pandascore.co/images/team/image/137747/533px_team_shadowkek_bbsb5_allmode.png"
-        }
-      ],
-      "stream": "https://www.youtube.com/@betboomesports/live"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-24T16:00:00Z",
-      "league": "Winline Star Series",
-      "teams": [
-        {
-          "name": "Cooman Club",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139233/cooman_club.png"
-        },
-        {
-          "name": "NS Club",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/winlinestarseries"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-24T16:00:00Z",
-      "league": "Winline Star Series",
-      "teams": [
-        {
-          "name": "GPK Club",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png"
-        },
-        {
-          "name": "Stray Club",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138722/554px_stray_club_allmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/winlinestarseries"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-24T16:00:00Z",
-      "league": "EPL Masters",
-      "teams": [
-        {
-          "name": "Froglings",
-          "image": ""
-        },
-        {
-          "name": "KALMY",
-          "image": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png"
-        }
-      ],
-      "stream": "https://kick.com/epldota_en2"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-24T17:00:00Z",
-      "league": "CIS Battle",
-      "teams": [
-        {
-          "name": "Z10",
-          "image": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-        },
-        {
-          "name": "Legends Gaming",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/cisdota2"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-24T18:00:00Z",
-      "league": "BetBoom Streamers Battle",
-      "teams": [
-        {
-          "name": "CHO",
-          "image": ""
-        },
-        {
-          "name": "OverDrive",
-          "image": "https://cdn-api.pandascore.co/images/team/image/137745/533px_team_over_drive_bbsb5_allmode.png"
-        }
-      ],
-      "stream": "https://www.youtube.com/@betboomesports/live"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-24T18:00:00Z",
-      "league": "Esports Pro Circuit ",
-      "teams": [
-        {
-          "name": "ECP",
-          "image": ""
-        },
-        {
-          "name": "Troll Division",
-          "image": ""
-        }
-      ],
-      "stream": "https://www.twitch.tv/epc_ru"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-24T19:00:00Z",
-      "league": "Winline Star Series",
-      "teams": [
-        {
-          "name": "Recrent Club",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139232/recrent_club.png"
-        },
-        {
-          "name": "Stray Club",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138722/554px_stray_club_allmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/winlinestarseries"
     },
     {
       "game": "cs2",
@@ -274,6 +66,22 @@
       "stream": ""
     },
     {
+      "game": "dota2",
+      "time": "2026-12-25T08:00:00Z",
+      "league": "CIS Battle",
+      "teams": [
+        {
+          "name": "TS.A",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+        },
+        {
+          "name": "GGS",
+          "image": ""
+        }
+      ],
+      "stream": "https://www.twitch.tv/cisdota2"
+    },
+    {
       "game": "cs2",
       "time": "2026-12-25T09:00:00Z",
       "league": "United21",
@@ -306,6 +114,22 @@
       "stream": ""
     },
     {
+      "game": "dota2",
+      "time": "2026-12-25T10:00:00Z",
+      "league": "EPL Masters",
+      "teams": [
+        {
+          "name": "V",
+          "image": ""
+        },
+        {
+          "name": "YeS",
+          "image": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+        }
+      ],
+      "stream": "https://kick.com/epldota_en2"
+    },
+    {
       "game": "cs2",
       "time": "2026-12-25T11:30:00Z",
       "league": "United21",
@@ -320,6 +144,173 @@
         }
       ],
       "stream": "https://kick.com/united21_en"
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-25T12:00:00Z",
+      "league": "CyberClash",
+      "teams": [
+        {
+          "name": "WW",
+          "image": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png"
+        },
+        {
+          "name": "LUN",
+          "image": ""
+        }
+      ],
+      "stream": "https://www.twitch.tv/epl_pro"
+    },
+    {
+      "game": "dota2",
+      "time": "2026-12-25T12:00:00Z",
+      "league": "Esports Pro Circuit ",
+      "teams": [
+        {
+          "name": "TS.A",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+        },
+        {
+          "name": "Legends Gaming",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/epc_ru"
+    },
+    {
+      "game": "dota2",
+      "time": "2026-12-25T13:00:00Z",
+      "league": "EPL Masters",
+      "teams": [
+        {
+          "name": "Froglings",
+          "image": ""
+        },
+        {
+          "name": "CH",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png"
+        }
+      ],
+      "stream": "https://kick.com/epldota_en2"
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-25T15:00:00Z",
+      "league": "CyberClash",
+      "teams": [
+        {
+          "name": "NEM",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137289/190px_team_nem_darkmode.png"
+        },
+        {
+          "name": "Y27",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/epl_pro"
+    },
+    {
+      "game": "dota2",
+      "time": "2026-12-25T15:00:00Z",
+      "league": "Esports Pro Circuit ",
+      "teams": [
+        {
+          "name": "LYNX",
+          "image": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
+        },
+        {
+          "name": "Pandilo Brothers",
+          "image": ""
+        }
+      ],
+      "stream": "https://www.twitch.tv/epc_ru"
+    },
+    {
+      "game": "dota2",
+      "time": "2026-12-25T16:00:00Z",
+      "league": "EPL Masters",
+      "teams": [
+        {
+          "name": "RISE",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png"
+        },
+        {
+          "name": "LEGION",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png"
+        }
+      ],
+      "stream": "https://kick.com/epldota_en2"
+    },
+    {
+      "game": "dota2",
+      "time": "2026-12-25T16:00:00Z",
+      "league": "CIS Battle",
+      "teams": [
+        {
+          "name": "YeS",
+          "image": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+        },
+        {
+          "name": "4P",
+          "image": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/cisdota2"
+    },
+    {
+      "game": "dota2",
+      "time": "2026-12-25T17:00:00Z",
+      "league": "CIS Battle",
+      "teams": [
+        {
+          "name": "Z10",
+          "image": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
+        },
+        {
+          "name": "Mnsp",
+          "image": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/cisdota2"
+    },
+    {
+      "game": "dota2",
+      "time": "2026-12-25T18:00:00Z",
+      "league": "Esports Pro Circuit ",
+      "teams": [
+        {
+          "name": "Legends Gaming",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
+        },
+        {
+          "name": "Pandilo Brothers",
+          "image": ""
+        }
+      ],
+      "stream": "https://www.twitch.tv/epc_ru"
+    },
+    {
+      "game": "dota2",
+      "time": "2026-12-25T19:00:00Z",
+      "league": "EPL Masters",
+      "teams": [
+        {
+          "name": "KALMY",
+          "image": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png"
+        },
+        {
+          "name": "Na`Vi",
+          "image": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png"
+        }
+      ],
+      "stream": "https://kick.com/epldota_en2"
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-26T03:00:00Z",
+      "league": "VOID Masters",
+      "teams": [],
+      "stream": ""
     },
     {
       "game": "valorant",

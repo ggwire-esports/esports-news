@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-24T13:03:32.389Z",
+  "updatedAt": "2026-12-24T22:25:16.313Z",
   "articles": [
+    {
+      "title": "Statement regarding Merger and Close of Offer for Subscription",
+      "description": "Octopus AIM VCT 2 plc",
+      "url": "https://www.manilatimes.net/2026/12/24/tmt-newswire/globenewswire/statement-regarding-merger-and-close-of-offer-for-subscription/2497214",
+      "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+      "publishedAt": "2026-12-24T07:13:44Z",
+      "source": "The Manila Times",
+      "game": "valorant"
+    },
     {
       "title": "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
       "description": "Leakers have dug into Fortnite game files and uncovered that the Lord of the Rings collab will begin with the New Year’s countdown.",
@@ -286,15 +295,6 @@
       "url": "https://www.invenglobal.com/articles/29893/riot-games-unveils-trailer-for-valorant-animated-short",
       "image": "https://static.invenglobal.com/upload/image/2026/12/11/i1796962565434513.jpeg",
       "publishedAt": "2026-12-11T04:14:06Z",
-      "source": "InvenGlobal",
-      "game": "valorant"
-    },
-    {
-      "title": "SOOP to Broadcast 3 Valorant Offseason Tournaments",
-      "description": "SOOP will broadcast three global Valorant offseason tournaments held in China, the United States, and South Korea from December 6 to 20.",
-      "url": "https://www.invenglobal.com/articles/29746/soop-to-broadcast-3-valorant-offseason-tournaments",
-      "image": "https://static.invenglobal.com/upload/image/2026/12/09/i1796793246763817.jpeg",
-      "publishedAt": "2026-12-09T05:12:13Z",
       "source": "InvenGlobal",
       "game": "valorant"
     },
