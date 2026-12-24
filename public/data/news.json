@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-23T22:29:04.387Z",
+  "updatedAt": "2026-12-24T04:30:34.549Z",
   "articles": [
+    {
+      "title": "Fortnite Item Shop gets Smiling Friends characters: Here's how to get the skins",
+      "description": "Fortnite has added Smiling Friends characters to its Item Shop.",
+      "url": "https://timesofindia.indiatimes.com/technology/gaming/fortnite-item-shop-adds-smiling-friends-characters-heres-how-to-get-the-skins/articleshow/136989856.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136989890,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-23T15:57:00Z",
+      "source": "Times of India",
+      "game": "fortnite"
+    },
     {
       "title": "After asking employees to stop writing code manually, Fortnite maker Epic Games faces ‘hypocrisy’ criticism for banning AI training on its games, CEO Tim Sweeney defends company, saying: ‘You're readi",
       "description": "Epic Games CEO Tim Sweeney has responded to ‘hypocrisy’ criticism against the company.",
@@ -89,15 +98,6 @@
       "image": "https://www.thenews.com.pk/assets/uploads/2026-12-21/1428553_062056_updates.jpg",
       "publishedAt": "2026-12-21T13:38:00Z",
       "source": "The News International",
-      "game": "fortnite"
-    },
-    {
-      "title": "Classic Peter Griffin Finally Comes to Fortnite",
-      "description": "A new batch of Family Guy skins is now available in Fortnite, and it includes the classic version of Peter Griffin.",
-      "url": "https://www.polygon.com/fortnite-family-guy-classic-peter-griffin-skin/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25125223/924733706.jpg?w=1600&h=900&fit=crop",
-      "publishedAt": "2026-12-21T10:46:54Z",
-      "source": "Polygon",
       "game": "fortnite"
     },
     {
@@ -333,15 +333,6 @@
       "publishedAt": "2026-11-29T18:30:20Z",
       "source": "XDA Developers",
       "game": "dota2"
-    },
-    {
-      "title": "SkewMond leaves G2 Esports and joins Karmine Corp for 2027",
-      "description": "Karmine Corp (KC) has signed jungler Rudy 'SkewMond' Semaan from G2 Esports for the 2027 League of Legends EMEA Championship (LEC) season.",
-      "url": "https://www.invenglobal.com/articles/28993/skewmond-leaves-g2-esports-and-joins-karmine-corp-for-2027",
-      "image": "https://static.invenglobal.com/upload/image/2026/11/23/r1795456776782454.jpeg",
-      "publishedAt": "2026-11-23T16:51:18Z",
-      "source": "InvenGlobal",
-      "game": "lol"
     }
   ]
 }

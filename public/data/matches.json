@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:29:06.054Z",
+  "updatedAt": "2026-12-24T04:30:36.858Z",
   "matches": [
     {
       "game": "cs2",
@@ -119,12 +119,12 @@
       "league": "CIS Battle",
       "teams": [
         {
-          "name": "MODUS",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
+          "name": "YeS",
+          "image": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
         },
         {
-          "name": "GGS",
-          "image": ""
+          "name": "4P",
+          "image": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png"
         }
       ],
       "stream": "https://www.twitch.tv/cisdota2"
@@ -215,12 +215,12 @@
       "league": "CIS Battle",
       "teams": [
         {
-          "name": "YeS",
-          "image": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+          "name": "MODUS",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
         },
         {
-          "name": "4P",
-          "image": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png"
+          "name": "GGS",
+          "image": ""
         }
       ],
       "stream": "https://www.twitch.tv/cisdota2"
