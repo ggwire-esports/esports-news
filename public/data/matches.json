@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:22:47.409Z",
+  "updatedAt": "2026-12-26T04:07:10.472Z",
   "matches": [
     {
       "game": "cs2",
@@ -19,22 +19,6 @@
     },
     {
       "game": "cs2",
-      "time": "2026-12-26T03:00:00Z",
-      "league": "VOID Masters",
-      "teams": [
-        {
-          "name": "LVG",
-          "image": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
-        },
-        {
-          "name": "MSTAR",
-          "image": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png"
-        }
-      ],
-      "stream": ""
-    },
-    {
-      "game": "cs2",
       "time": "2026-12-26T05:00:00Z",
       "league": "VOID Masters",
       "teams": [
@@ -47,7 +31,7 @@
           "image": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png"
         }
       ],
-      "stream": ""
+      "stream": "https://www.twitch.tv/vlark"
     },
     {
       "game": "dota2",
@@ -79,7 +63,7 @@
           "image": "https://cdn-api.pandascore.co/images/team/image/137155/kaleido_gaming_2025_allmode.png"
         }
       ],
-      "stream": ""
+      "stream": "https://www.twitch.tv/vlark"
     },
     {
       "game": "dota2",
@@ -143,7 +127,7 @@
           "image": "https://cdn-api.pandascore.co/images/team/image/133900/543px_the_huns_esports_2025_allmode.png"
         }
       ],
-      "stream": ""
+      "stream": "https://www.twitch.tv/vlark"
     },
     {
       "game": "dota2",
@@ -167,12 +151,12 @@
       "league": "EPL Masters",
       "teams": [
         {
-          "name": "LEGION",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png"
+          "name": "RISE",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png"
         },
         {
-          "name": "Na`Vi",
-          "image": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png"
+          "name": "Froglings",
+          "image": ""
         }
       ],
       "stream": "https://kick.com/epldota_en2"
@@ -263,12 +247,12 @@
       "league": "EPL Masters",
       "teams": [
         {
-          "name": "KALMY",
-          "image": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png"
+          "name": "LEGION",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png"
         },
         {
-          "name": "YeS",
-          "image": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+          "name": "Na`Vi",
+          "image": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png"
         }
       ],
       "stream": "https://kick.com/epldota_en2"
@@ -324,6 +308,13 @@
     {
       "game": "cs2",
       "time": "2026-12-27T03:00:00Z",
+      "league": "VOID Masters",
+      "teams": [],
+      "stream": ""
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-27T05:00:00Z",
       "league": "VOID Masters",
       "teams": [],
       "stream": ""
