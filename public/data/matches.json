@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T04:14:21.180Z",
+  "updatedAt": "2026-12-28T15:20:07.204Z",
   "matches": [
     {
       "game": "cs2",
@@ -18,104 +18,8 @@
       "stream": "https://kick.com/fiesta_cs"
     },
     {
-      "game": "cs2",
-      "time": "2026-12-28T05:00:00Z",
-      "league": "VOID Masters",
-      "teams": [
-        {
-          "name": "LVG",
-          "image": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
-        },
-        {
-          "name": "WXM",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/lamm1k"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-28T09:00:00Z",
-      "league": "United21",
-      "teams": [
-        {
-          "name": "KOMANDA",
-          "image": ""
-        },
-        {
-          "name": "EAC",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png"
-        }
-      ],
-      "stream": "https://kick.com/united21_en"
-    },
-    {
       "game": "dota2",
-      "time": "2026-12-28T09:00:00Z",
-      "league": "Esports Pro Circuit ",
-      "teams": [
-        {
-          "name": "P-",
-          "image": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
-        },
-        {
-          "name": "ECP",
-          "image": ""
-        }
-      ],
-      "stream": "https://www.twitch.tv/epc_ru"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-28T09:00:00Z",
-      "league": "CIS Battle",
-      "teams": [
-        {
-          "name": "Legends Gaming",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-        },
-        {
-          "name": "GGS",
-          "image": ""
-        }
-      ],
-      "stream": "https://www.twitch.tv/cisdota2"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-28T12:00:00Z",
-      "league": "Esports Pro Circuit ",
-      "teams": [
-        {
-          "name": "TS.A",
-          "image": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-        },
-        {
-          "name": "TS",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/epc_ru"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-28T12:00:00Z",
-      "league": "CIS Battle",
-      "teams": [
-        {
-          "name": "MODUS",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
-        },
-        {
-          "name": "Mnsp",
-          "image": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/cisdota2"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-28T15:00:00Z",
+      "time": "2026-12-28T15:15:00Z",
       "league": "Esports Pro Circuit ",
       "teams": [
         {
@@ -128,13 +32,6 @@
         }
       ],
       "stream": "https://www.twitch.tv/epc_ru"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-28T15:00:00Z",
-      "league": "CIS Battle",
-      "teams": [],
-      "stream": "https://www.twitch.tv/cisdota2"
     },
     {
       "game": "dota2",
@@ -169,17 +66,51 @@
       "stream": "https://www.twitch.tv/cisdota2"
     },
     {
+      "game": "dota2",
+      "time": "2026-12-28T18:00:00Z",
+      "league": "Esports Pro Circuit ",
+      "teams": [
+        {
+          "name": "Legends Gaming",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
+        },
+        {
+          "name": "Pandilo Brothers",
+          "image": ""
+        }
+      ],
+      "stream": "https://www.twitch.tv/epc_ru"
+    },
+    {
       "game": "cs2",
       "time": "2026-12-29T03:00:00Z",
       "league": "VOID Masters",
-      "teams": [],
+      "teams": [
+        {
+          "name": "5S",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png"
+        },
+        {
+          "name": "LVG",
+          "image": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
+        }
+      ],
       "stream": "https://www.twitch.tv/lamm1k"
     },
     {
       "game": "cs2",
       "time": "2026-12-29T05:00:00Z",
       "league": "VOID Masters",
-      "teams": [],
+      "teams": [
+        {
+          "name": "MSTAR",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png"
+        },
+        {
+          "name": "WXM",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png"
+        }
+      ],
       "stream": "https://www.twitch.tv/lamm1k"
     },
     {
@@ -200,7 +131,14 @@
     },
     {
       "game": "dota2",
-      "time": "2026-12-29T11:00:00Z",
+      "time": "2026-12-29T09:00:00Z",
+      "league": "CIS Battle",
+      "teams": [],
+      "stream": "https://www.twitch.tv/cisdota2"
+    },
+    {
+      "game": "dota2",
+      "time": "2026-12-29T13:00:00Z",
       "league": "CIS Battle",
       "teams": [],
       "stream": "https://www.twitch.tv/cisdota2"
@@ -251,6 +189,34 @@
         {
           "name": "TYLOO",
           "image": "https://cdn-api.pandascore.co/images/team/image/3248/TYLOO.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/acl"
+    },
+    {
+      "game": "cs2",
+      "time": "2027-01-02T10:00:00Z",
+      "league": "RES Showdown",
+      "teams": [
+        {
+          "name": "BIG",
+          "image": "https://cdn-api.pandascore.co/images/team/image/3249/600px_big_2020_lightmode.png"
+        },
+        {
+          "name": "1113",
+          "image": ""
+        }
+      ],
+      "stream": "https://kick.com/rlgcs"
+    },
+    {
+      "game": "cs2",
+      "time": "2027-01-02T11:00:00Z",
+      "league": "Asian Champions League",
+      "teams": [
+        {
+          "name": "NEXVOID",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138151/593px_nexvoid_2026_allmode.png"
         }
       ],
       "stream": "https://www.twitch.tv/acl"
