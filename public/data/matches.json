@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:20:07.204Z",
+  "updatedAt": "2026-12-29T01:25:14.672Z",
   "matches": [
     {
       "game": "cs2",
@@ -16,70 +16,6 @@
         }
       ],
       "stream": "https://kick.com/fiesta_cs"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-28T15:15:00Z",
-      "league": "Esports Pro Circuit ",
-      "teams": [
-        {
-          "name": "V",
-          "image": ""
-        },
-        {
-          "name": "Troll Division",
-          "image": ""
-        }
-      ],
-      "stream": "https://www.twitch.tv/epc_ru"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-28T16:00:00Z",
-      "league": "EPL Masters",
-      "teams": [
-        {
-          "name": "Na`Vi",
-          "image": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png"
-        },
-        {
-          "name": "LEGION",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png"
-        }
-      ],
-      "stream": "https://kick.com/epldota_en2"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-28T18:00:00Z",
-      "league": "CIS Battle",
-      "teams": [
-        {
-          "name": "YeS",
-          "image": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
-        },
-        {
-          "name": "Z10",
-          "image": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/cisdota2"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-28T18:00:00Z",
-      "league": "Esports Pro Circuit ",
-      "teams": [
-        {
-          "name": "Legends Gaming",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-        },
-        {
-          "name": "Pandilo Brothers",
-          "image": ""
-        }
-      ],
-      "stream": "https://www.twitch.tv/epc_ru"
     },
     {
       "game": "cs2",
@@ -131,16 +67,30 @@
     },
     {
       "game": "dota2",
-      "time": "2026-12-29T09:00:00Z",
+      "time": "2026-12-29T12:00:00Z",
       "league": "CIS Battle",
-      "teams": [],
+      "teams": [
+        {
+          "name": "Z10",
+          "image": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
+        },
+        {
+          "name": "Legends Gaming",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
+        }
+      ],
       "stream": "https://www.twitch.tv/cisdota2"
     },
     {
       "game": "dota2",
-      "time": "2026-12-29T13:00:00Z",
+      "time": "2026-12-29T16:00:00Z",
       "league": "CIS Battle",
-      "teams": [],
+      "teams": [
+        {
+          "name": "YeS",
+          "image": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+        }
+      ],
       "stream": "https://www.twitch.tv/cisdota2"
     },
     {
