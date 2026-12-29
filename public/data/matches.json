@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:25:14.672Z",
+  "updatedAt": "2026-12-29T14:23:20.313Z",
   "matches": [
     {
       "game": "cs2",
@@ -18,70 +18,6 @@
       "stream": "https://kick.com/fiesta_cs"
     },
     {
-      "game": "cs2",
-      "time": "2026-12-29T03:00:00Z",
-      "league": "VOID Masters",
-      "teams": [
-        {
-          "name": "5S",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png"
-        },
-        {
-          "name": "LVG",
-          "image": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/lamm1k"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-29T05:00:00Z",
-      "league": "VOID Masters",
-      "teams": [
-        {
-          "name": "MSTAR",
-          "image": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png"
-        },
-        {
-          "name": "WXM",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/lamm1k"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-29T09:00:00Z",
-      "league": "Esports Pro Circuit ",
-      "teams": [
-        {
-          "name": "Legends Gaming",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-        },
-        {
-          "name": "Troll Division",
-          "image": ""
-        }
-      ],
-      "stream": "https://www.twitch.tv/epc_ru"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-29T12:00:00Z",
-      "league": "CIS Battle",
-      "teams": [
-        {
-          "name": "Z10",
-          "image": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-        },
-        {
-          "name": "Legends Gaming",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/cisdota2"
-    },
-    {
       "game": "dota2",
       "time": "2026-12-29T16:00:00Z",
       "league": "CIS Battle",
@@ -95,17 +31,111 @@
     },
     {
       "game": "cs2",
+      "time": "2026-12-29T16:30:00Z",
+      "league": "United21",
+      "teams": [
+        {
+          "name": "KOMANDA",
+          "image": ""
+        },
+        {
+          "name": "FOR",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png"
+        }
+      ],
+      "stream": "https://kick.com/united21_en"
+    },
+    {
+      "game": "cs2",
       "time": "2026-12-30T03:00:00Z",
       "league": "VOID Masters",
-      "teams": [],
+      "teams": [
+        {
+          "name": "LVG",
+          "image": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
+        },
+        {
+          "name": "WXM",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png"
+        }
+      ],
       "stream": "https://www.twitch.tv/lamm1k"
     },
     {
       "game": "cs2",
       "time": "2026-12-30T05:00:00Z",
       "league": "VOID Masters",
-      "teams": [],
+      "teams": [
+        {
+          "name": "5S",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png"
+        }
+      ],
       "stream": "https://www.twitch.tv/lamm1k"
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-30T09:00:00Z",
+      "league": "United21",
+      "teams": [
+        {
+          "name": "TOOBISIE",
+          "image": ""
+        },
+        {
+          "name": "BALU TEAM",
+          "image": ""
+        }
+      ],
+      "stream": ""
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-30T11:30:00Z",
+      "league": "United21",
+      "teams": [
+        {
+          "name": "PSN.A",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138281/687px_passion_ua_academy_2025_darkmode.png"
+        },
+        {
+          "name": "HDC LAB",
+          "image": ""
+        }
+      ],
+      "stream": ""
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-30T14:00:00Z",
+      "league": "United21",
+      "teams": [
+        {
+          "name": "South Park",
+          "image": ""
+        },
+        {
+          "name": "WIMOK",
+          "image": ""
+        }
+      ],
+      "stream": ""
+    },
+    {
+      "game": "cs2",
+      "time": "2026-12-30T16:30:00Z",
+      "league": "United21",
+      "teams": [
+        {
+          "name": "OldMix",
+          "image": ""
+        },
+        {
+          "name": "TheChampionGG",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139314/488px_the_champion_gg_allmode.png"
+        }
+      ],
+      "stream": ""
     },
     {
       "game": "cs2",
@@ -127,46 +157,6 @@
         {
           "name": "5S",
           "image": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/acl"
-    },
-    {
-      "game": "cs2",
-      "time": "2027-01-02T09:00:00Z",
-      "league": "Asian Champions League",
-      "teams": [
-        {
-          "name": "TYLOO",
-          "image": "https://cdn-api.pandascore.co/images/team/image/3248/TYLOO.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/acl"
-    },
-    {
-      "game": "cs2",
-      "time": "2027-01-02T10:00:00Z",
-      "league": "RES Showdown",
-      "teams": [
-        {
-          "name": "BIG",
-          "image": "https://cdn-api.pandascore.co/images/team/image/3249/600px_big_2020_lightmode.png"
-        },
-        {
-          "name": "1113",
-          "image": ""
-        }
-      ],
-      "stream": "https://kick.com/rlgcs"
-    },
-    {
-      "game": "cs2",
-      "time": "2027-01-02T11:00:00Z",
-      "league": "Asian Champions League",
-      "teams": [
-        {
-          "name": "NEXVOID",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138151/593px_nexvoid_2026_allmode.png"
         }
       ],
       "stream": "https://www.twitch.tv/acl"
@@ -261,6 +251,22 @@
     },
     {
       "game": "valorant",
+      "time": "2027-01-14T09:00:00Z",
+      "league": "VCT",
+      "teams": [
+        {
+          "name": "NOVA",
+          "image": "https://cdn-api.pandascore.co/images/team/image/133287/800px_nova_esports_2025_full_allmode.png"
+        },
+        {
+          "name": "WBG",
+          "image": "https://cdn-api.pandascore.co/images/team/image/128956/696px_weibo_gaming_full_lightmode.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/valorantesports_cn"
+    },
+    {
+      "game": "valorant",
       "time": "2027-01-14T10:00:00Z",
       "league": "VCT",
       "teams": [
@@ -273,6 +279,22 @@
     },
     {
       "game": "valorant",
+      "time": "2027-01-14T12:00:00Z",
+      "league": "VCT",
+      "teams": [
+        {
+          "name": "DRG",
+          "image": "https://cdn-api.pandascore.co/images/team/image/133279/168px_dragon_ranger_gaming_logo_without_text_allmode.png"
+        },
+        {
+          "name": "AT",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139027/a_team_lightmode.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/valorantesports_cn"
+    },
+    {
+      "game": "valorant",
       "time": "2027-01-14T13:00:00Z",
       "league": "VCT",
       "teams": [
@@ -282,38 +304,6 @@
         }
       ],
       "stream": "https://www.twitch.tv/valorant_id"
-    },
-    {
-      "game": "valorant",
-      "time": "2027-01-14T16:00:00Z",
-      "league": "VCT",
-      "teams": [
-        {
-          "name": "MMM",
-          "image": ""
-        },
-        {
-          "name": "M8",
-          "image": "https://cdn-api.pandascore.co/images/team/image/133115/621px_gentle_mates_2024_lightmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/valorant_tur"
-    },
-    {
-      "game": "valorant",
-      "time": "2027-01-14T19:00:00Z",
-      "league": "VCT",
-      "teams": [
-        {
-          "name": "MDR",
-          "image": "https://cdn-api.pandascore.co/images/team/image/130451/223px_mandatory_2022_allmode.png"
-        },
-        {
-          "name": "GS",
-          "image": "https://cdn-api.pandascore.co/images/team/image/130231/111px_galatasaray_esports_allmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/valorant_tur"
     },
     {
       "game": "lol",
