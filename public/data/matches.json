@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:23:20.313Z",
+  "updatedAt": "2026-12-29T22:59:06.583Z",
   "matches": [
     {
       "game": "cs2",
@@ -16,34 +16,6 @@
         }
       ],
       "stream": "https://kick.com/fiesta_cs"
-    },
-    {
-      "game": "dota2",
-      "time": "2026-12-29T16:00:00Z",
-      "league": "CIS Battle",
-      "teams": [
-        {
-          "name": "YeS",
-          "image": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/cisdota2"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-29T16:30:00Z",
-      "league": "United21",
-      "teams": [
-        {
-          "name": "KOMANDA",
-          "image": ""
-        },
-        {
-          "name": "FOR",
-          "image": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png"
-        }
-      ],
-      "stream": "https://kick.com/united21_en"
     },
     {
       "game": "cs2",
@@ -87,7 +59,7 @@
           "image": ""
         }
       ],
-      "stream": ""
+      "stream": "https://kick.com/united21_en"
     },
     {
       "game": "cs2",
@@ -103,7 +75,7 @@
           "image": ""
         }
       ],
-      "stream": ""
+      "stream": "https://kick.com/united21_en"
     },
     {
       "game": "cs2",
@@ -119,7 +91,7 @@
           "image": ""
         }
       ],
-      "stream": ""
+      "stream": "https://kick.com/united21_en"
     },
     {
       "game": "cs2",
@@ -135,7 +107,7 @@
           "image": "https://cdn-api.pandascore.co/images/team/image/139314/488px_the_champion_gg_allmode.png"
         }
       ],
-      "stream": ""
+      "stream": "https://kick.com/united21_en"
     },
     {
       "game": "cs2",
@@ -160,6 +132,178 @@
         }
       ],
       "stream": "https://www.twitch.tv/acl"
+    },
+    {
+      "game": "cs2",
+      "time": "2027-01-02T09:00:00Z",
+      "league": "Asian Champions League",
+      "teams": [
+        {
+          "name": "TYLOO",
+          "image": "https://cdn-api.pandascore.co/images/team/image/3248/TYLOO.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/acl"
+    },
+    {
+      "game": "dota2",
+      "time": "2027-01-03T09:00:00Z",
+      "league": "Esports Pro Circuit ",
+      "teams": [
+        {
+          "name": "TS.A",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+        },
+        {
+          "name": "Troll Division",
+          "image": ""
+        }
+      ],
+      "stream": "https://www.twitch.tv/epc_ru"
+    },
+    {
+      "game": "dota2",
+      "time": "2027-01-03T12:00:00Z",
+      "league": "Esports Pro Circuit ",
+      "teams": [
+        {
+          "name": "V",
+          "image": ""
+        },
+        {
+          "name": "ECP",
+          "image": ""
+        }
+      ],
+      "stream": "https://www.twitch.tv/epc_ru"
+    },
+    {
+      "game": "dota2",
+      "time": "2027-01-03T15:00:00Z",
+      "league": "Esports Pro Circuit ",
+      "teams": [
+        {
+          "name": "P-",
+          "image": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
+        },
+        {
+          "name": "ECP",
+          "image": ""
+        }
+      ],
+      "stream": "https://www.twitch.tv/epc_ru"
+    },
+    {
+      "game": "dota2",
+      "time": "2027-01-03T18:00:00Z",
+      "league": "Esports Pro Circuit ",
+      "teams": [
+        {
+          "name": "P-",
+          "image": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
+        },
+        {
+          "name": "Troll Division",
+          "image": ""
+        }
+      ],
+      "stream": "https://www.twitch.tv/epc_ru"
+    },
+    {
+      "game": "dota2",
+      "time": "2027-01-05T09:00:00Z",
+      "league": "Esports Pro Circuit ",
+      "teams": [
+        {
+          "name": "TS.A",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+        },
+        {
+          "name": "P-",
+          "image": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/epc_ru"
+    },
+    {
+      "game": "dota2",
+      "time": "2027-01-05T12:00:00Z",
+      "league": "Esports Pro Circuit ",
+      "teams": [
+        {
+          "name": "V",
+          "image": ""
+        },
+        {
+          "name": "Troll Division",
+          "image": ""
+        }
+      ],
+      "stream": "https://www.twitch.tv/epc_ru"
+    },
+    {
+      "game": "dota2",
+      "time": "2027-01-06T09:00:00Z",
+      "league": "Esports Pro Circuit ",
+      "teams": [
+        {
+          "name": "TS.A",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+        },
+        {
+          "name": "V",
+          "image": ""
+        }
+      ],
+      "stream": "https://www.twitch.tv/epc_ru"
+    },
+    {
+      "game": "dota2",
+      "time": "2027-01-06T12:00:00Z",
+      "league": "Esports Pro Circuit ",
+      "teams": [
+        {
+          "name": "P-",
+          "image": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
+        },
+        {
+          "name": "V",
+          "image": ""
+        }
+      ],
+      "stream": "https://www.twitch.tv/epc_ru"
+    },
+    {
+      "game": "dota2",
+      "time": "2027-01-06T15:00:00Z",
+      "league": "Esports Pro Circuit ",
+      "teams": [
+        {
+          "name": "TS.A",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+        },
+        {
+          "name": "ECP",
+          "image": ""
+        }
+      ],
+      "stream": "https://www.twitch.tv/epc_ru"
+    },
+    {
+      "game": "dota2",
+      "time": "2027-01-06T18:00:00Z",
+      "league": "Esports Pro Circuit ",
+      "teams": [
+        {
+          "name": "ECP",
+          "image": ""
+        },
+        {
+          "name": "Troll Division",
+          "image": ""
+        }
+      ],
+      "stream": "https://www.twitch.tv/epc_ru"
     },
     {
       "game": "valorant",
