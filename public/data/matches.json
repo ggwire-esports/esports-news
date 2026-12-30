@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:59:06.583Z",
+  "updatedAt": "2026-12-30T04:32:19.335Z",
   "matches": [
     {
       "game": "cs2",
@@ -16,22 +16,6 @@
         }
       ],
       "stream": "https://kick.com/fiesta_cs"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-30T03:00:00Z",
-      "league": "VOID Masters",
-      "teams": [
-        {
-          "name": "LVG",
-          "image": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
-        },
-        {
-          "name": "WXM",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/lamm1k"
     },
     {
       "game": "cs2",
@@ -144,6 +128,22 @@
         }
       ],
       "stream": "https://www.twitch.tv/acl"
+    },
+    {
+      "game": "cs2",
+      "time": "2027-01-02T10:00:00Z",
+      "league": "RES Showdown",
+      "teams": [
+        {
+          "name": "BIG",
+          "image": "https://cdn-api.pandascore.co/images/team/image/3249/600px_big_2020_lightmode.png"
+        },
+        {
+          "name": "1113",
+          "image": ""
+        }
+      ],
+      "stream": "https://kick.com/rlgcs"
     },
     {
       "game": "dota2",

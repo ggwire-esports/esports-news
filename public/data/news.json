@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-29T22:59:04.198Z",
+  "updatedAt": "2026-12-30T04:32:17.455Z",
   "articles": [
+    {
+      "title": "‘The Lord of the Rings’ Is in Fortnite. Here’s Everything in the Item Shop.",
+      "description": "See what the Fortnite Lord of the Rings crossover adds to the Item Shop, including Gandalf, Aragorn, Gollum, and more.",
+      "url": "https://www.vice.com/en/article/the-lord-of-the-rings-is-in-fortnite-heres-everything-in-the-item-shop/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/image-2.png?w=1280",
+      "publishedAt": "2026-12-29T15:01:54Z",
+      "source": "VICE",
+      "game": "fortnite"
+    },
+    {
+      "title": "Fortnite Infinite Voted Worst Season of All Time by Players",
+      "description": "Fortnite Infinite has been voted the worst Fortnite season of all time by players, dethroning the controversial Chapter 2 Season 6 Primal update.",
+      "url": "https://www.vice.com/en/article/fortnite-infinite-voted-worst-season-of-all-time/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Fortnite-Infinite-Voted-Worst-Season-of-All-Time-by-Players.png?w=1280",
+      "publishedAt": "2026-12-29T12:58:44Z",
+      "source": "VICE",
+      "game": "fortnite"
+    },
     {
       "title": "PGL Lodz 2027 gets 14 teams as Spirit, Aurora and MongolZ turn down invites: Here’s how much the winner and each team take home from the $1 million prize pool",
       "description": "PGL’s 2027 Counter-Strike 2 tournament in Lodz, Poland, is shaping up with 14 invited squads; the final two entrants will emerge from a European qualifier on January 9–11. From March 18 to 28, teams will battle through best-of-three Swiss play, with eight advancing to knockout playoffs. The event features a best-of-five championship and third-place match, backed by a $1 million purse shared between players and organisations, plus team-ranking bonuses.",
@@ -110,15 +128,6 @@
       "game": "cs2"
     },
     {
-      "title": "Attack on Titan Fortnite Skins Return for the First Time in 3 Years",
-      "description": "The Attack on Titan Fortnite skins are returning after three years. Here is the December 24 release time and how much Mikasa and Levi are expected to cost.",
-      "url": "https://www.vice.com/en/article/attack-on-titan-fortnite-skins-return-release-date-prices/",
-      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Attack-on-Titan-Fortnite-Skins-Return-for-the-First-Time-in-3-Years.png?w=1280",
-      "publishedAt": "2026-12-23T18:13:29Z",
-      "source": "VICE",
-      "game": "fortnite"
-    },
-    {
       "title": "Admission of Further Securities to Trading",
       "description": "Octopus Future Generations VCT plc",
       "url": "https://www.manilatimes.net/2026/12/24/tmt-newswire/globenewswire/admission-of-further-securities-to-trading/2497014",
@@ -135,15 +144,6 @@
       "publishedAt": "2026-12-23T17:49:32Z",
       "source": "The Manila Times",
       "game": "valorant"
-    },
-    {
-      "title": "12 South Shore school vacation activities for kids",
-      "description": "From free ice skating and Pokémon cards to Lego building and Fortnite, explore South Shore kids activities happening Dec. 27-31.",
-      "url": "https://www.patriotledger.com/story/lifestyle/things-to-do/2026/12/23/south-shore-kids-christmas-break-activities-2026/93261635007/",
-      "image": "https://www.patriotledger.com/gcdn/presto/2022/12/20/NPAL/e6812d57-85db-4762-bc0e-ae7b90c3411b-2022_Year_End_GD-98_.JPG?crop=1463,823,x80,y0&width=1463&height=823&format=pjpg&auto=webp",
-      "publishedAt": "2026-12-23T17:00:04Z",
-      "source": "Quincy Patriot Ledger",
-      "game": "fortnite"
     },
     {
       "title": "donk, ZywOo, m0NESY and NiKo among nominees for HLTV Awards 2026 panel honors",
@@ -324,15 +324,6 @@
       "publishedAt": "2026-11-30T19:06:11Z",
       "source": "InvenGlobal",
       "game": "lol"
-    },
-    {
-      "title": "Is 6 CPU cores enough for gaming? Disabling E-cores revealed the catch",
-      "description": "CS2 and Dota 2 barely noticed losing my Core i5-13600K's efficiency cores, yet modern AAA games quickly ate up the headroom",
-      "url": "https://www.xda-developers.com/is-6-cpu-cores-enough-for-gaming-disabling-e-cores-revealed-the-catch/",
-      "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/10/intel-12th-gen-cpu-motherboard.jpg?w=1600&h=900&fit=crop",
-      "publishedAt": "2026-11-29T18:30:20Z",
-      "source": "XDA Developers",
-      "game": "dota2"
     }
   ]
 }
