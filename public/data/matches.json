@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T04:32:19.335Z",
+  "updatedAt": "2026-12-30T13:30:50.491Z",
   "matches": [
     {
       "game": "cs2",
@@ -16,50 +16,6 @@
         }
       ],
       "stream": "https://kick.com/fiesta_cs"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-30T05:00:00Z",
-      "league": "VOID Masters",
-      "teams": [
-        {
-          "name": "5S",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/lamm1k"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-30T09:00:00Z",
-      "league": "United21",
-      "teams": [
-        {
-          "name": "TOOBISIE",
-          "image": ""
-        },
-        {
-          "name": "BALU TEAM",
-          "image": ""
-        }
-      ],
-      "stream": "https://kick.com/united21_en"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-30T11:30:00Z",
-      "league": "United21",
-      "teams": [
-        {
-          "name": "PSN.A",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138281/687px_passion_ua_academy_2025_darkmode.png"
-        },
-        {
-          "name": "HDC LAB",
-          "image": ""
-        }
-      ],
-      "stream": "https://kick.com/united21_en"
     },
     {
       "game": "cs2",
@@ -140,6 +96,50 @@
         },
         {
           "name": "1113",
+          "image": ""
+        }
+      ],
+      "stream": "https://kick.com/rlgcs"
+    },
+    {
+      "game": "cs2",
+      "time": "2027-01-02T11:00:00Z",
+      "league": "Asian Champions League",
+      "teams": [
+        {
+          "name": "NEXVOID",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138151/593px_nexvoid_2026_allmode.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/acl"
+    },
+    {
+      "game": "cs2",
+      "time": "2027-01-02T13:00:00Z",
+      "league": "RES Showdown",
+      "teams": [
+        {
+          "name": "ICE",
+          "image": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png"
+        },
+        {
+          "name": "KOI",
+          "image": "https://cdn-api.pandascore.co/images/team/image/125785/movistar_ko_ilogo_square.png"
+        }
+      ],
+      "stream": "https://kick.com/rlgcs"
+    },
+    {
+      "game": "cs2",
+      "time": "2027-01-02T15:00:00Z",
+      "league": "RES Showdown",
+      "teams": [
+        {
+          "name": "DEN",
+          "image": "https://cdn-api.pandascore.co/images/team/image/138988/454px_dendele_cs_allmode.png"
+        },
+        {
+          "name": "FAKEDOI",
           "image": ""
         }
       ],
