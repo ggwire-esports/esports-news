@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-31T04:40:28.661Z",
+  "updatedAt": "2026-12-31T13:45:59.478Z",
   "articles": [
+    {
+      "title": "AI won't kill gaming with ‘quantity over quality’, says CEO behind Fortnite",
+      "description": "Epic Games CEO Tim Sweeney believes artificial intelligence will not lead to a gaming industry dominated ‘low-quality, vibe-coded’ games. | Trending",
+      "url": "https://www.hindustantimes.com/trending/ai-wont-kill-gaming-with-quantity-over-quality-says-ceo-behind-fortnite-101798681026955.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/31/1600x900/logo/tim_sweeney_1774838748557_1774838758327_1798681355028_5gHw_f93ca144-3a5d-4361-9299-c46cda112cff_glMy.png",
+      "publishedAt": "2026-12-31T01:43:00Z",
+      "source": "Hindustan Times",
+      "game": "fortnite"
+    },
+    {
+      "title": "2022 Worlds champion DRX files for a Singapore listing as revenue jumps 40.4% but losses widen",
+      "description": "DRX Corp., the South Korean esports organization behind the 2022 League of Legends World Championship winner, has lodged a preliminary offer document for a listing on Catalist, the Singapore Exchange'",
+      "url": "https://www.invenglobal.com/articles/30665/2022-worlds-champion-drx-files-for-a-singapore-listing-as-revenue-jumps-404-but-losses-widen",
+      "image": "https://static.invenglobal.com/upload/image/2026/12/30/i1798660815951598.jpeg",
+      "publishedAt": "2026-12-30T20:00:19Z",
+      "source": "InvenGlobal",
+      "game": "lol"
+    },
     {
       "title": "Okko becomes official Russian-language broadcast studio for ESL and PGL tournaments",
       "description": "Russian streaming service Okko has signed a multi-year deal with betting partners Winline and Fonbet to become the official Russian-language broadcast studio for ESL and PGL tournaments in Counter-Strike 2 (CS2) and Dota 2.",
@@ -126,15 +144,6 @@
       "publishedAt": "2026-12-24T07:13:44Z",
       "source": "The Manila Times",
       "game": "valorant"
-    },
-    {
-      "title": "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
-      "description": "Leakers have dug into Fortnite game files and uncovered that the Lord of the Rings collab will begin with the New Year’s countdown.",
-      "url": "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22149022/two_towers_4k_eye_of_sauron.jpg?w=1600&h=900&fit=crop",
-      "publishedAt": "2026-12-23T20:39:12Z",
-      "source": "Polygon",
-      "game": "fortnite"
     },
     {
       "title": "StarSeries Season 21 heads to China with $1.5 million on the line for CS2 teams",
