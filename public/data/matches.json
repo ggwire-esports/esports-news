@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:30:50.491Z",
+  "updatedAt": "2026-12-31T00:11:40.018Z",
   "matches": [
     {
       "game": "cs2",
@@ -19,44 +19,16 @@
     },
     {
       "game": "cs2",
-      "time": "2026-12-30T14:00:00Z",
-      "league": "United21",
-      "teams": [
-        {
-          "name": "South Park",
-          "image": ""
-        },
-        {
-          "name": "WIMOK",
-          "image": ""
-        }
-      ],
-      "stream": "https://kick.com/united21_en"
-    },
-    {
-      "game": "cs2",
-      "time": "2026-12-30T16:30:00Z",
-      "league": "United21",
-      "teams": [
-        {
-          "name": "OldMix",
-          "image": ""
-        },
-        {
-          "name": "TheChampionGG",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139314/488px_the_champion_gg_allmode.png"
-        }
-      ],
-      "stream": "https://kick.com/united21_en"
-    },
-    {
-      "game": "cs2",
       "time": "2027-01-02T05:00:00Z",
       "league": "Asian Champions League",
       "teams": [
         {
           "name": "CW",
           "image": "https://cdn-api.pandascore.co/images/team/image/134264/222px_cw_allmode.png"
+        },
+        {
+          "name": "AVG",
+          "image": ""
         }
       ],
       "stream": "https://www.twitch.tv/acl"
@@ -69,6 +41,10 @@
         {
           "name": "5S",
           "image": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png"
+        },
+        {
+          "name": "THE",
+          "image": "https://cdn-api.pandascore.co/images/team/image/133900/543px_the_huns_esports_2025_allmode.png"
         }
       ],
       "stream": "https://www.twitch.tv/acl"
@@ -81,6 +57,10 @@
         {
           "name": "TYLOO",
           "image": "https://cdn-api.pandascore.co/images/team/image/3248/TYLOO.png"
+        },
+        {
+          "name": "madlikewizards",
+          "image": "https://cdn-api.pandascore.co/images/team/image/126269/madlikewizards.png"
         }
       ],
       "stream": "https://www.twitch.tv/acl"
@@ -109,6 +89,10 @@
         {
           "name": "NEXVOID",
           "image": "https://cdn-api.pandascore.co/images/team/image/138151/593px_nexvoid_2026_allmode.png"
+        },
+        {
+          "name": "MSTAR",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png"
         }
       ],
       "stream": "https://www.twitch.tv/acl"
@@ -144,6 +128,29 @@
         }
       ],
       "stream": "https://kick.com/rlgcs"
+    },
+    {
+      "game": "cs2",
+      "time": "2027-01-02T16:00:00Z",
+      "league": "RES Showdown",
+      "teams": [
+        {
+          "name": "FNC",
+          "image": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png"
+        },
+        {
+          "name": "JS",
+          "image": "https://cdn-api.pandascore.co/images/team/image/134188/190px_johnny_speeds_allmode.png"
+        }
+      ],
+      "stream": "https://kick.com/rlgcs"
+    },
+    {
+      "game": "cs2",
+      "time": "2027-01-02T17:00:00Z",
+      "league": "BLAST Bounty",
+      "teams": [],
+      "stream": ""
     },
     {
       "game": "dota2",
@@ -307,147 +314,163 @@
     },
     {
       "game": "valorant",
-      "time": "2027-01-11T10:00:00Z",
-      "league": "VCT",
+      "time": "2027-01-07T05:00:00Z",
+      "league": "Asia Pacific Predator League",
       "teams": [
         {
-          "name": "QTD",
-          "image": "https://cdn-api.pandascore.co/images/team/image/136807/520px_qt_dig_2025_allmode.png"
+          "name": "BON",
+          "image": "https://cdn-api.pandascore.co/images/team/image/130277/963px_bonkers_2023_allmode.png"
         },
         {
-          "name": "Gen.G",
-          "image": "https://cdn-api.pandascore.co/images/team/image/128473/699px_gen.g_esports_2026_allmode.png"
+          "name": "IGNITE",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139850/75px_ignite_gaming_allmode.png"
         }
       ],
-      "stream": "https://www.twitch.tv/valorant_id"
+      "stream": "https://www.twitch.tv/predatorgaming_ph_a"
     },
     {
       "game": "valorant",
-      "time": "2027-01-11T13:00:00Z",
-      "league": "VCT",
+      "time": "2027-01-07T05:00:00Z",
+      "league": "Asia Pacific Predator League",
       "teams": [
         {
-          "name": "ZETA",
-          "image": "https://cdn-api.pandascore.co/images/team/image/129326/600px_zeta_division_lightmode.png"
+          "name": "ORG",
+          "image": "https://cdn-api.pandascore.co/images/team/image/129329/190px_valorant_oceania_tour_2021_icon.png"
         },
         {
-          "name": "CR",
-          "image": "https://cdn-api.pandascore.co/images/team/image/129017/111px_crazy_raccoon_2021_allmode.png"
+          "name": "Jade Nova Glory",
+          "image": ""
         }
       ],
-      "stream": "https://www.twitch.tv/valorant_id"
+      "stream": "https://www.twitch.tv/predatorgaming_ph_a"
     },
     {
       "game": "valorant",
-      "time": "2027-01-12T10:00:00Z",
-      "league": "VCT",
+      "time": "2027-01-07T05:00:00Z",
+      "league": "Asia Pacific Predator League",
       "teams": [
         {
-          "name": "RRQ",
-          "image": "https://cdn-api.pandascore.co/images/team/image/130638/600px_rex_regum_qeon_allmode.png"
+          "name": "GODX",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139571/godx_lightmode.png"
         },
         {
-          "name": "GAM",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139672/adonis_marineslogo_square.png"
+          "name": "GLE",
+          "image": "https://cdn-api.pandascore.co/images/team/image/129535/600px_god_like_2021_allmode.png"
         }
       ],
-      "stream": "https://www.twitch.tv/valorant_id"
+      "stream": "https://www.twitch.tv/predatorgaming_ph_a"
     },
     {
       "game": "valorant",
-      "time": "2027-01-12T13:00:00Z",
-      "league": "VCT",
+      "time": "2027-01-07T05:00:00Z",
+      "league": "Asia Pacific Predator League",
       "teams": [
         {
-          "name": "SPE",
-          "image": "https://cdn-api.pandascore.co/images/team/image/129076/573px_sharper_esport_2021_allmode.png"
+          "name": "OAS",
+          "image": "https://cdn-api.pandascore.co/images/team/image/129397/oasis_gaming_2021_allmode.png"
         },
         {
-          "name": "XE",
-          "image": "https://cdn-api.pandascore.co/images/team/image/135281/1029px_xipto_esports_2025_allmode.png"
+          "name": "Original Gaming",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139515/original_gaming_2026_allmode.png"
         }
       ],
-      "stream": "https://www.twitch.tv/valorant_jpn"
+      "stream": "https://www.twitch.tv/predatorgaming_ph_a"
     },
     {
       "game": "valorant",
-      "time": "2027-01-13T10:00:00Z",
-      "league": "VCT",
+      "time": "2027-01-07T06:00:00Z",
+      "league": "Asia Pacific Predator League",
       "teams": [
         {
-          "name": "T1",
-          "image": "https://cdn-api.pandascore.co/images/team/image/128647/600px_t1_infoboximage.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/valorant_id"
-    },
-    {
-      "game": "valorant",
-      "time": "2027-01-13T13:00:00Z",
-      "league": "VCT",
-      "teams": [
-        {
-          "name": "VARREL",
-          "image": "https://cdn-api.pandascore.co/images/team/image/134426/728px_varrel_lightmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/valorant_id"
-    },
-    {
-      "game": "valorant",
-      "time": "2027-01-14T09:00:00Z",
-      "league": "VCT",
-      "teams": [
-        {
-          "name": "NOVA",
-          "image": "https://cdn-api.pandascore.co/images/team/image/133287/800px_nova_esports_2025_full_allmode.png"
+          "name": "ZZ",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139541/team_z_japanese_lightmode.png"
         },
         {
-          "name": "WBG",
-          "image": "https://cdn-api.pandascore.co/images/team/image/128956/696px_weibo_gaming_full_lightmode.png"
+          "name": "KRY",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139655/433px_kryon_esports_allmode.png"
         }
       ],
-      "stream": "https://www.twitch.tv/valorantesports_cn"
+      "stream": "https://www.twitch.tv/predatorgaming_ph_a"
     },
     {
       "game": "valorant",
-      "time": "2027-01-14T10:00:00Z",
-      "league": "VCT",
+      "time": "2027-01-07T06:00:00Z",
+      "league": "Asia Pacific Predator League",
       "teams": [
         {
-          "name": "PR",
-          "image": "https://cdn-api.pandascore.co/images/team/image/128917/712px_paper_rex_lightmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/valorant_id"
-    },
-    {
-      "game": "valorant",
-      "time": "2027-01-14T12:00:00Z",
-      "league": "VCT",
-      "teams": [
-        {
-          "name": "DRG",
-          "image": "https://cdn-api.pandascore.co/images/team/image/133279/168px_dragon_ranger_gaming_logo_without_text_allmode.png"
+          "name": "RXS",
+          "image": "https://cdn-api.pandascore.co/images/team/image/136893/850px_revenant_x_spark_2026_allmode.png"
         },
         {
-          "name": "AT",
-          "image": "https://cdn-api.pandascore.co/images/team/image/139027/a_team_lightmode.png"
+          "name": "FCY",
+          "image": "https://cdn-api.pandascore.co/images/team/image/130482/600px_fancy_united_esports_2022_allmode.png"
         }
       ],
-      "stream": "https://www.twitch.tv/valorantesports_cn"
+      "stream": "https://www.twitch.tv/predatorgaming_ph_a"
     },
     {
       "game": "valorant",
-      "time": "2027-01-14T13:00:00Z",
-      "league": "VCT",
+      "time": "2027-01-07T06:00:00Z",
+      "league": "Asia Pacific Predator League",
       "teams": [
         {
-          "name": "FS",
-          "image": "https://cdn-api.pandascore.co/images/team/image/128912/285px_fullsense_logo_icon_allmode.png"
+          "name": "LIT",
+          "image": "https://cdn-api.pandascore.co/images/team/image/137797/lit_teamlogo_square.png"
+        },
+        {
+          "name": "SRP",
+          "image": "https://cdn-api.pandascore.co/images/team/image/134516/277px_sherpa_valorant_allmode.png"
         }
       ],
-      "stream": "https://www.twitch.tv/valorant_id"
+      "stream": "https://www.twitch.tv/predatorgaming_ph_a"
+    },
+    {
+      "game": "valorant",
+      "time": "2027-01-07T06:00:00Z",
+      "league": "Asia Pacific Predator League",
+      "teams": [
+        {
+          "name": "TSBE",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139718/488px_team_secret_x_boom_esports_lightmode.png"
+        },
+        {
+          "name": "Team MIO",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139681/479px_team_mio_allmode.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/predatorgaming_ph_a"
+    },
+    {
+      "game": "valorant",
+      "time": "2027-01-07T07:00:00Z",
+      "league": "Asia Pacific Predator League",
+      "teams": [
+        {
+          "name": "BON",
+          "image": "https://cdn-api.pandascore.co/images/team/image/130277/963px_bonkers_2023_allmode.png"
+        },
+        {
+          "name": "ZZ",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139541/team_z_japanese_lightmode.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/predatorgaming_ph_a"
+    },
+    {
+      "game": "valorant",
+      "time": "2027-01-07T07:00:00Z",
+      "league": "Asia Pacific Predator League",
+      "teams": [
+        {
+          "name": "ORG",
+          "image": "https://cdn-api.pandascore.co/images/team/image/129329/190px_valorant_oceania_tour_2021_icon.png"
+        },
+        {
+          "name": "RXS",
+          "image": "https://cdn-api.pandascore.co/images/team/image/136893/850px_revenant_x_spark_2026_allmode.png"
+        }
+      ],
+      "stream": "https://www.twitch.tv/predatorgaming_ph_a"
     },
     {
       "game": "lol",

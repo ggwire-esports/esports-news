@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-30T13:30:49.053Z",
+  "updatedAt": "2026-12-31T00:11:37.961Z",
   "articles": [
+    {
+      "title": "Okko becomes official Russian-language broadcast studio for ESL and PGL tournaments",
+      "description": "Russian streaming service Okko has signed a multi-year deal with betting partners Winline and Fonbet to become the official Russian-language broadcast studio for ESL and PGL tournaments in Counter-Strike 2 (CS2) and Dota 2.",
+      "url": "https://www.invenglobal.com/articles/30652/okko-becomes-official-russian-language-broadcast-studio-for-esl-and-pgl-tournaments",
+      "image": "https://static.invenglobal.com/upload/image/2026/12/30/r1798609573533719.jpeg",
+      "publishedAt": "2026-12-30T05:47:02Z",
+      "source": "InvenGlobal",
+      "game": "dota2"
+    },
+    {
+      "title": "Team Spirit parts ways with Counter-Strike 2 player zont1x",
+      "description": "Team Spirit has parted ways with Counter-Strike 2 player Myroslav 'zont1x', the organisation announced on X (formerly Twitter) on December 25th.",
+      "url": "https://www.invenglobal.com/articles/30647/team-spirit-parts-ways-with-counter-strike-2-player-zont1x",
+      "image": "https://static.invenglobal.com/upload/image/2026/12/30/r1798608882398699.jpeg",
+      "publishedAt": "2026-12-30T05:35:44Z",
+      "source": "InvenGlobal",
+      "game": "cs2"
+    },
     {
       "title": "‘The Lord of the Rings’ Is in Fortnite. Here’s Everything in the Item Shop.",
       "description": "See what the Fortnite Lord of the Rings crossover adds to the Item Shop, including Gandalf, Aragorn, Gollum, and more.",
@@ -272,24 +290,6 @@
       "game": "valorant"
     },
     {
-      "title": "Inside Singapore’s first Counter-Strike Major: Shooeys, proposals and pure fun",
-      "description": "Singapore’s first Counter-Strike 2 Major featured shooeys, marriage proposals and Furia’s victory, with four-day ticket prices reaching nearly S$1,000.",
-      "url": "https://www.channelnewsasia.com/lifestyle/living/pgl-major-2026-counter-strike-2-fans-shooeys-proposals-6714016",
-      "image": "https://dam.mediacorp.sg/image/upload/s--ym4UAXiH--/c_crop,h_877,w_1560,x_0,y_73/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/14/pgl_major_singapore_2026-1.jpg?itok=_Un1CwL8",
-      "publishedAt": "2026-12-14T03:12:00Z",
-      "source": "CNA",
-      "game": "cs2"
-    },
-    {
-      "title": "Developer Rewrites Counter-Strike 2 From Scratch, Achieves A Mind-Blowing 945,000 FPS On A Single NVIDIA GPU",
-      "description": "A developer has recreated Counter-Strike 2 from scratch, achieving 945,000 FPS across parallel simulations on a single NVIDIA RTX PRO 6000 GPU.",
-      "url": "https://wccftech.com/developer-rewrites-counter-strike-2-from-scratch-achieves-a-mind-blowing-945000-fps-on-a-single-nvidia-gpu/",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-Image-2.jpg",
-      "publishedAt": "2026-12-12T11:49:42Z",
-      "source": "Wccftech",
-      "game": "cs2"
-    },
-    {
       "title": "Riot Games Unveils Trailer for VALORANT Animated Short",
       "description": "On December 11 KST, Riot Games unveiled the trailer for the VALORANT animated short OPERATION NIGHTFALL at The Game Awards (TGA) 2026. The 24-minute film is scheduled for release in January 2027.",
       "url": "https://www.invenglobal.com/articles/29893/riot-games-unveils-trailer-for-valorant-animated-short",
@@ -313,15 +313,6 @@
       "url": "https://www.invenglobal.com/articles/29627/lol-champion-eunpyeong-meditech-high-school-hope-more-students-participate",
       "image": "https://static.invenglobal.com/upload/image/2026/12/06/i1796548806535708.jpeg",
       "publishedAt": "2026-12-06T09:15:58Z",
-      "source": "InvenGlobal",
-      "game": "lol"
-    },
-    {
-      "title": "G2 Esports unveils 2027 League of Legends roster",
-      "description": "G2 Esports has announced its League of Legends roster for the 2027 season, presenting the news on X as mid laner Caps choosing the line-up.",
-      "url": "https://www.invenglobal.com/articles/29282/g2-esports-unveils-2027-league-of-legends-roster",
-      "image": "https://static.invenglobal.com/upload/image/2026/11/30/r1796065449927411.jpeg",
-      "publishedAt": "2026-11-30T19:06:11Z",
       "source": "InvenGlobal",
       "game": "lol"
     }
