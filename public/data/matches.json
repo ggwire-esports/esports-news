@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T04:27:34.866Z",
+  "updatedAt": "2027-01-02T12:53:21.975Z",
   "matches": [
     {
       "game": "cs2",
@@ -16,102 +16,6 @@
         }
       ],
       "stream": "https://kick.com/fiesta_cs"
-    },
-    {
-      "game": "cs2",
-      "time": "2027-01-02T05:00:00Z",
-      "league": "Asian Champions League",
-      "teams": [
-        {
-          "name": "CW",
-          "image": "https://cdn-api.pandascore.co/images/team/image/134264/222px_cw_allmode.png"
-        },
-        {
-          "name": "AVG",
-          "image": ""
-        }
-      ],
-      "stream": "https://www.twitch.tv/acl"
-    },
-    {
-      "game": "cs2",
-      "time": "2027-01-02T07:00:00Z",
-      "league": "Asian Champions League",
-      "teams": [
-        {
-          "name": "5S",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png"
-        },
-        {
-          "name": "THE",
-          "image": "https://cdn-api.pandascore.co/images/team/image/133900/543px_the_huns_esports_2025_allmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/acl"
-    },
-    {
-      "game": "cs2",
-      "time": "2027-01-02T09:00:00Z",
-      "league": "Asian Champions League",
-      "teams": [
-        {
-          "name": "TYLOO",
-          "image": "https://cdn-api.pandascore.co/images/team/image/3248/TYLOO.png"
-        },
-        {
-          "name": "madlikewizards",
-          "image": "https://cdn-api.pandascore.co/images/team/image/126269/madlikewizards.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/acl"
-    },
-    {
-      "game": "cs2",
-      "time": "2027-01-02T10:00:00Z",
-      "league": "RES Showdown",
-      "teams": [
-        {
-          "name": "BIG",
-          "image": "https://cdn-api.pandascore.co/images/team/image/3249/600px_big_2020_lightmode.png"
-        },
-        {
-          "name": "1113",
-          "image": ""
-        }
-      ],
-      "stream": "https://kick.com/rlgcs"
-    },
-    {
-      "game": "cs2",
-      "time": "2027-01-02T11:00:00Z",
-      "league": "Asian Champions League",
-      "teams": [
-        {
-          "name": "NEXVOID",
-          "image": "https://cdn-api.pandascore.co/images/team/image/138151/593px_nexvoid_2026_allmode.png"
-        },
-        {
-          "name": "MSTAR",
-          "image": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png"
-        }
-      ],
-      "stream": "https://www.twitch.tv/acl"
-    },
-    {
-      "game": "cs2",
-      "time": "2027-01-02T13:00:00Z",
-      "league": "RES Showdown",
-      "teams": [
-        {
-          "name": "ICE",
-          "image": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png"
-        },
-        {
-          "name": "KOI",
-          "image": "https://cdn-api.pandascore.co/images/team/image/125785/movistar_ko_ilogo_square.png"
-        }
-      ],
-      "stream": "https://kick.com/rlgcs"
     },
     {
       "game": "cs2",
@@ -151,6 +55,84 @@
       "league": "BLAST Bounty",
       "teams": [],
       "stream": ""
+    },
+    {
+      "game": "cs2",
+      "time": "2027-01-02T18:00:00Z",
+      "league": "RES Showdown",
+      "teams": [
+        {
+          "name": "SHIN",
+          "image": "https://cdn-api.pandascore.co/images/team/image/135468/241px_shinde_n_lightmode.png"
+        },
+        {
+          "name": "tt",
+          "image": ""
+        }
+      ],
+      "stream": "https://kick.com/rlgcs"
+    },
+    {
+      "game": "cs2",
+      "time": "2027-01-02T19:00:00Z",
+      "league": "RES Showdown",
+      "teams": [
+        {
+          "name": "VP",
+          "image": "https://cdn-api.pandascore.co/images/team/image/3288/600px_virtus.pro_2019.png"
+        },
+        {
+          "name": "LUN",
+          "image": ""
+        }
+      ],
+      "stream": "https://kick.com/rlgcs"
+    },
+    {
+      "game": "cs2",
+      "time": "2027-01-02T20:00:00Z",
+      "league": "BLAST Bounty",
+      "teams": [],
+      "stream": ""
+    },
+    {
+      "game": "cs2",
+      "time": "2027-01-02T21:00:00Z",
+      "league": "RES Showdown",
+      "teams": [
+        {
+          "name": "IMP",
+          "image": "https://cdn-api.pandascore.co/images/team/image/126377/711px_imperial_esports_2025_allmode.png"
+        },
+        {
+          "name": "DKR",
+          "image": "https://cdn-api.pandascore.co/images/team/image/139848/532px_dkr_esports_allmode.png"
+        }
+      ],
+      "stream": "https://kick.com/rlgcs"
+    },
+    {
+      "game": "cs2",
+      "time": "2027-01-02T23:00:00Z",
+      "league": "BLAST Bounty",
+      "teams": [],
+      "stream": ""
+    },
+    {
+      "game": "cs2",
+      "time": "2027-01-03T00:00:00Z",
+      "league": "RES Showdown",
+      "teams": [
+        {
+          "name": "paiN",
+          "image": "https://cdn-api.pandascore.co/images/team/image/125751/800px_pai_n_gaming_2023_lightmode.png"
+        },
+        {
+          "name": "Telas",
+          "image": ""
+        }
+      ],
+      "stream": "https://kick.com/rlgcs"
     },
     {
       "game": "dota2",
